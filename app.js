@@ -28,8 +28,7 @@
   let categoryLayers = {};
   let categoryClusters = {};
   let activeTiers = new Set(['S', 'A', 'B', 'C']);
-  let activeCategories = new Set();
-  let activeCities = new Set();
+  let activeCityCategories = new Map(); // city -> Set(categories)
   let searchQuery = '';
   let searchDebounceTimer = null;
 
@@ -39,8 +38,7 @@
     sidebar: document.getElementById('sidebar'),
     sidebarToggle: document.getElementById('sidebar-toggle'),
     sidebarOpen: document.getElementById('sidebar-open'),
-    categoryFilters: document.getElementById('category-filters'),
-    cityFilters: document.getElementById('city-filters'),
+    placesFilters: document.getElementById('places-filters'),
     searchInput: document.getElementById('search-input'),
     searchClear: document.getElementById('search-clear'),
     resetBtn: document.getElementById('reset-filters'),
@@ -48,13 +46,9 @@
     totalCount: document.getElementById('total-count')
   };
 
-  // ─── Icons (SVG data URLs for reliability) ───
+  // ─── Icons ───
   function createIcon(tier) {
     const color = CONFIG.tiers[tier]?.color || CONFIG.tiers.C.color;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28">
-      <path fill="${color}" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
-      <circle cx="12" cy="9" r="2.5" fill="white"/>
-    </svg>`;
     return L.divIcon({
       className: 'custom-marker',
       html: `<div class="marker-pin" style="background:${color}"></div>`,
@@ -110,7 +104,6 @@
       attributionControl: true
     });
 
-    // Tile layers
     const tiles = {
       light: L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
@@ -152,7 +145,6 @@
       const geojson = await response.json();
       allFeatures = geojson.features || [];
 
-      // Normalize features: extract lat/lon from geometry
       allFeatures.forEach(f => {
         const coords = f.geometry?.coordinates;
         if (coords && coords.length >= 2) {
@@ -162,8 +154,7 @@
       });
 
       els.totalCount.textContent = allFeatures.length;
-      buildCityFilters();
-      buildCategoryFilters();
+      buildPlacesFilters();
       renderMarkers();
       updateStats();
     } catch (err) {
@@ -176,118 +167,152 @@
     }
   }
 
-  // ─── City filter builder ───
-  function buildCityFilters() {
-    const cities = new Map();
+  // ─── Build hierarchical city → category filters ───
+  function buildPlacesFilters() {
+    // Structure: city -> category -> {total, tiers}
+    const hierarchy = new Map();
+
     allFeatures.forEach(f => {
       const city = f.properties.city || 'Other';
-      const count = cities.get(city) || 0;
-      cities.set(city, count + 1);
+      const cat = f.properties.category || 'Other';
+      const tier = f.properties.tier || 'C';
+
+      if (!hierarchy.has(city)) {
+        hierarchy.set(city, { total: 0, categories: new Map() });
+      }
+      const cityData = hierarchy.get(city);
+      cityData.total++;
+
+      if (!cityData.categories.has(cat)) {
+        cityData.categories.set(cat, { total: 0, tiers: { S: 0, A: 0, B: 0, C: 0 } });
+      }
+      const catData = cityData.categories.get(cat);
+      catData.total++;
+      if (catData.tiers[tier] !== undefined) catData.tiers[tier]++;
     });
 
-    const sortedCities = Array.from(cities.entries()).sort((a, b) => b[1] - a[1]);
+    // Sort cities by total count
+    const sortedCities = Array.from(hierarchy.entries()).sort((a, b) => b[1].total - a[1].total);
 
-    els.cityFilters.innerHTML = sortedCities.map(([city, count]) => {
-      activeCities.add(city);
+    // Initialize state: all city-category pairs active
+    activeCityCategories = new Map();
+    sortedCities.forEach(([city, cityData]) => {
+      activeCityCategories.set(city, new Set(cityData.categories.keys()));
+    });
+
+    // Build HTML
+    els.placesFilters.innerHTML = sortedCities.map(([city, cityData]) => {
+      const cityId = `city-${escapeHtml(city).replace(/[^a-zA-Z0-9]/g, '-')}`;
+      const sortedCats = Array.from(cityData.categories.entries()).sort((a, b) => b[1].total - a[1].total);
+
+      const categoriesHtml = sortedCats.map(([cat, catData]) => {
+        const tierBadges = ['S', 'A', 'B', 'C']
+          .filter(t => catData.tiers[t] > 0)
+          .map(t => `<span class="tier-count tier-${t.toLowerCase()}">${catData.tiers[t]}</span>`)
+          .join('');
+
+        return `
+          <label class="places-category">
+            <input type="checkbox" checked data-city="${escapeHtml(city)}" data-category="${escapeHtml(cat)}">
+            <span class="checkmark"></span>
+            <span class="places-category-name" title="${escapeHtml(cat)}">${escapeHtml(cat)}</span>
+            <span class="places-category-badges">${tierBadges}</span>
+          </label>
+        `;
+      }).join('');
+
       return `
-        <label class="city-filter">
-          <input type="checkbox" checked data-city="${escapeHtml(city)}">
-          <span class="checkmark"></span>
-          <span class="city-name" title="${escapeHtml(city)}">${escapeHtml(city)}</span>
-          <span class="city-count">${count}</span>
-        </label>
+        <div class="places-city-group">
+          <label class="places-city">
+            <input type="checkbox" checked data-city="${escapeHtml(city)}" id="${cityId}">
+            <span class="checkmark"></span>
+            <span class="places-city-name">${escapeHtml(city)}</span>
+            <span class="places-city-count">${cityData.total}</span>
+          </label>
+          <div class="places-city-categories">
+            ${categoriesHtml}
+          </div>
+        </div>
       `;
     }).join('');
 
-    // Attach listeners
-    els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    // Attach city checkbox listeners (bulk toggle)
+    els.placesFilters.querySelectorAll('.places-city input').forEach(cb => {
       cb.addEventListener('change', () => {
         const city = cb.dataset.city;
-        if (cb.checked) activeCities.add(city);
-        else activeCities.delete(city);
+        const cityGroup = cb.closest('.places-city-group');
+        const catCbs = cityGroup.querySelectorAll('.places-category input');
+
+        if (cb.checked) {
+          const cats = new Set();
+          catCbs.forEach(ccb => {
+            ccb.checked = true;
+            cats.add(ccb.dataset.category);
+          });
+          activeCityCategories.set(city, cats);
+        } else {
+          catCbs.forEach(ccb => { ccb.checked = false; });
+          activeCityCategories.set(city, new Set());
+        }
         updateVisibility();
       });
     });
 
-    // Select / unselect all cities
-    const selectAllBtn = document.getElementById('select-all-cities');
-    const unselectAllBtn = document.getElementById('unselect-all-cities');
+    // Attach category checkbox listeners
+    els.placesFilters.querySelectorAll('.places-category input').forEach(cb => {
+      cb.addEventListener('change', () => {
+        const city = cb.dataset.city;
+        const cat = cb.dataset.category;
+        const cityCats = activeCityCategories.get(city) || new Set();
+
+        if (cb.checked) {
+          cityCats.add(cat);
+        } else {
+          cityCats.delete(cat);
+        }
+        activeCityCategories.set(city, cityCats);
+
+        // Update parent city checkbox state
+        const cityGroup = cb.closest('.places-city-group');
+        const cityCb = cityGroup.querySelector('.places-city input');
+        const allCatCbs = cityGroup.querySelectorAll('.places-category input');
+        const checkedCount = Array.from(allCatCbs).filter(ccb => ccb.checked).length;
+        cityCb.checked = checkedCount > 0;
+        cityCb.indeterminate = checkedCount > 0 && checkedCount < allCatCbs.length;
+
+        updateVisibility();
+      });
+    });
+
+    // Select / unselect all
+    const selectAllBtn = document.getElementById('select-all-places');
+    const unselectAllBtn = document.getElementById('unselect-all-places');
 
     if (selectAllBtn) {
       selectAllBtn.addEventListener('click', () => {
-        cities.forEach((_, city) => activeCities.add(city));
-        els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+        els.placesFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+          cb.checked = true;
+          cb.indeterminate = false;
+        });
+        hierarchy.forEach((data, city) => {
+          activeCityCategories.set(city, new Set(data.categories.keys()));
+        });
         updateVisibility();
       });
     }
 
     if (unselectAllBtn) {
       unselectAllBtn.addEventListener('click', () => {
-        activeCities.clear();
-        els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+        els.placesFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+          cb.checked = false;
+          cb.indeterminate = false;
+        });
+        activeCityCategories.forEach((_, city) => {
+          activeCityCategories.set(city, new Set());
+        });
         updateVisibility();
       });
     }
-  }
-
-  // ─── Category filter builder ───
-  function buildCategoryFilters() {
-    // Gather per-category stats: total and per-tier counts
-    const catStats = new Map();
-    allFeatures.forEach(f => {
-      const cat = f.properties.category || 'Other';
-      const tier = f.properties.tier || 'C';
-      if (!catStats.has(cat)) {
-        catStats.set(cat, { total: 0, tiers: { S: 0, A: 0, B: 0, C: 0 } });
-      }
-      const stats = catStats.get(cat);
-      stats.total++;
-      if (stats.tiers[tier] !== undefined) stats.tiers[tier]++;
-    });
-
-    const sortedCats = Array.from(catStats.entries()).sort((a, b) => b[1].total - a[1].total);
-
-    els.categoryFilters.innerHTML = sortedCats.map(([cat, stats]) => {
-      activeCategories.add(cat);
-      const tierBadges = ['S', 'A', 'B', 'C']
-        .filter(t => stats.tiers[t] > 0)
-        .map(t => `<span class="tier-count tier-${t.toLowerCase()}">${stats.tiers[t]}</span>`)
-        .join('');
-      return `
-        <label class="category-filter">
-          <input type="checkbox" checked data-category="${escapeHtml(cat)}">
-          <span class="checkmark"></span>
-          <span class="category-name" title="${escapeHtml(cat)}">${escapeHtml(cat)}</span>
-          <span class="category-tier-badges">${tierBadges}</span>
-        </label>
-      `;
-    }).join('');
-
-    // Attach listeners
-    els.categoryFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => {
-      cb.addEventListener('change', () => {
-        const cat = cb.dataset.category;
-        if (cb.checked) activeCategories.add(cat);
-        else activeCategories.delete(cat);
-        updateVisibility();
-      });
-    });
-
-    // Select / unselect all
-    const selectAllBtn = document.getElementById('select-all-categories');
-    const unselectAllBtn = document.getElementById('unselect-all-categories');
-
-    selectAllBtn.addEventListener('click', () => {
-      catStats.forEach((_, cat) => activeCategories.add(cat));
-      els.categoryFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
-      updateVisibility();
-    });
-
-    unselectAllBtn.addEventListener('click', () => {
-      activeCategories.clear();
-      els.categoryFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
-      updateVisibility();
-    });
   }
 
   // ─── Tier filter listeners ───
@@ -307,13 +332,11 @@
 
   // ─── Marker rendering ───
   function renderMarkers() {
-    // Clear existing
     Object.values(categoryClusters).forEach(cluster => map.removeLayer(cluster));
     categoryLayers = {};
     categoryClusters = {};
     allMarkers = [];
 
-    // Group by category
     const byCategory = {};
     allFeatures.forEach(f => {
       const cat = f.properties.category || 'Other';
@@ -321,7 +344,6 @@
       byCategory[cat].push(f);
     });
 
-    // Create cluster group per category
     Object.entries(byCategory).forEach(([cat, features]) => {
       const cluster = L.markerClusterGroup({
         disableClusteringAtZoom: CONFIG.clusterDisableZoom,
@@ -362,27 +384,24 @@
   function updateVisibility() {
     const q = searchQuery.toLowerCase().trim();
 
-    // Rebuild clusters from scratch based on filters
     Object.entries(categoryClusters).forEach(([cat, cluster]) => {
-      const categoryActive = activeCategories.has(cat);
-
-      // Clear cluster
       cluster.clearLayers();
 
-      // Add back matching markers
       allMarkers.forEach(marker => {
         const p = marker.featureProps;
         if (p.category !== cat) return;
 
+        const city = p.city || 'Other';
+        const cityCats = activeCityCategories.get(city);
+        const cityCatActive = cityCats && cityCats.has(cat);
         const tierMatch = activeTiers.has(p.tier);
-        const cityMatch = activeCities.has(p.city || 'Other');
         const searchMatch = !q ||
           (p.name && p.name.toLowerCase().includes(q)) ||
           (p.zh && p.zh.toLowerCase().includes(q)) ||
           (p.category && p.category.toLowerCase().includes(q)) ||
           (p.why_meaningful && p.why_meaningful.toLowerCase().includes(q));
 
-        if (categoryActive && tierMatch && cityMatch && searchMatch) {
+        if (cityCatActive && tierMatch && searchMatch) {
           cluster.addLayer(marker);
         }
       });
@@ -426,17 +445,8 @@
       activeTiers = new Set(['S', 'A', 'B', 'C']);
       document.querySelectorAll('.tier-filters input').forEach(cb => cb.checked = true);
 
-      // Reset cities
-      activeCities = new Set();
-      allFeatures.forEach(f => activeCities.add(f.properties.city || 'Other'));
-      if (els.cityFilters) {
-        els.cityFilters.querySelectorAll('input').forEach(cb => cb.checked = true);
-      }
-
-      // Reset categories
-      activeCategories = new Set();
-      allFeatures.forEach(f => activeCategories.add(f.properties.category || 'Other'));
-      els.categoryFilters.querySelectorAll('input').forEach(cb => cb.checked = true);
+      // Reset places: rebuild filters from scratch
+      buildPlacesFilters();
 
       // Reset search
       clearTimeout(searchDebounceTimer);
@@ -464,7 +474,6 @@
     els.sidebarToggle.addEventListener('click', closeSidebar);
     els.sidebarOpen.addEventListener('click', openSidebar);
 
-    // Auto-close on mobile when clicking map
     map.on('click', () => {
       if (window.innerWidth <= 768) closeSidebar();
     });
