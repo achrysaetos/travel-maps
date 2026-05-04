@@ -261,7 +261,7 @@ html, body {
 
 .tier-s .tier-dot { background: #d7191c; }
 .tier-a .tier-dot { background: #fdae61; }
-.tier-b .tier-dot { background: #2b83ba; }
+.tier-b .tier-dot { background: #2ca02c; }
 .tier-c .tier-dot { background: #777; }
 
 .tier-label {
@@ -460,7 +460,7 @@ html, body {
 
 .tier-count.tier-s { background: #d7191c; }
 .tier-count.tier-a { background: #fdae61; }
-.tier-count.tier-b { background: #2b83ba; }
+.tier-count.tier-b { background: #2ca02c; }
 .tier-count.tier-c { background: #999; }
 
 /* Legend note */

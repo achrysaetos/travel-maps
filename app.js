@@ -17,7 +17,7 @@
     tiers: {
       S: { color: '#d7191c', label: 'Must do' },
       A: { color: '#fdae61', label: 'High value' },
-      B: { color: '#2b83ba', label: 'Optional' },
+      B: { color: '#2ca02c', label: 'Optional' },
       C: { color: '#777777', label: 'Niche' }
     }
   };
@@ -27,7 +27,7 @@
   let allFeatures = [];
   let categoryLayers = {};
   let categoryClusters = {};
-  let activeTiers = new Set(['S', 'A', 'B', 'C']);
+  let activeTiers = new Set(['S', 'A']);
   let activeCityCategories = new Map(); // city -> Set(categories)
   let searchQuery = '';
   let searchDebounceTimer = null;
@@ -45,6 +45,8 @@
     visibleCount: document.getElementById('visible-count'),
     totalCount: document.getElementById('total-count')
   };
+
+  const DEFAULT_CITIES = new Set(['Shanghai', 'Hangzhou', 'Suzhou']);
 
   // ─── Helpers ───
   function getFirstLevelCategory(cat) {
@@ -163,7 +165,7 @@
       els.totalCount.textContent = allFeatures.length;
       buildPlacesFilters();
       renderMarkers();
-      updateStats();
+      updateVisibility();
     } catch (err) {
       console.error('Failed to load data:', err);
       els.map.innerHTML = `<div class="error-banner">
@@ -201,15 +203,21 @@
     // Sort cities by total count
     const sortedCities = Array.from(hierarchy.entries()).sort((a, b) => b[1].total - a[1].total);
 
-    // Initialize state: all city-category pairs active
+    // Initialize state: only default cities active
     activeCityCategories = new Map();
     sortedCities.forEach(([city, cityData]) => {
-      activeCityCategories.set(city, new Set(cityData.categories.keys()));
+      if (DEFAULT_CITIES.has(city)) {
+        activeCityCategories.set(city, new Set(cityData.categories.keys()));
+      } else {
+        activeCityCategories.set(city, new Set());
+      }
     });
 
     // Build HTML
     els.placesFilters.innerHTML = sortedCities.map(([city, cityData]) => {
       const cityId = `city-${escapeHtml(city).replace(/[^a-zA-Z0-9]/g, '-')}`;
+      const isDefaultCity = DEFAULT_CITIES.has(city);
+      const cityChecked = isDefaultCity ? 'checked' : '';
       const sortedCats = Array.from(cityData.categories.entries()).sort((a, b) => b[1].total - a[1].total);
 
       const categoriesHtml = sortedCats.map(([cat, catData]) => {
@@ -217,10 +225,11 @@
           .filter(t => catData.tiers[t] > 0)
           .map(t => `<span class="tier-count tier-${t.toLowerCase()}">${catData.tiers[t]}</span>`)
           .join('');
+        const catChecked = isDefaultCity ? 'checked' : '';
 
         return `
           <label class="places-category">
-            <input type="checkbox" checked data-city="${escapeHtml(city)}" data-category="${escapeHtml(cat)}">
+            <input type="checkbox" ${catChecked} data-city="${escapeHtml(city)}" data-category="${escapeHtml(cat)}">
             <span class="checkmark"></span>
             <span class="places-category-name" title="${escapeHtml(cat)}">${escapeHtml(cat)}</span>
             <span class="places-category-badges">${tierBadges}</span>
@@ -231,7 +240,7 @@
       return `
         <div class="places-city-group">
           <label class="places-city">
-            <input type="checkbox" checked data-city="${escapeHtml(city)}" id="${cityId}">
+            <input type="checkbox" ${cityChecked} data-city="${escapeHtml(city)}" id="${cityId}">
             <span class="checkmark"></span>
             <span class="places-city-name">${escapeHtml(city)}</span>
             <span class="places-city-count">${cityData.total}</span>
@@ -449,8 +458,10 @@
   function initReset() {
     els.resetBtn.addEventListener('click', () => {
       // Reset tiers
-      activeTiers = new Set(['S', 'A', 'B', 'C']);
-      document.querySelectorAll('.tier-filters input').forEach(cb => cb.checked = true);
+      activeTiers = new Set(['S', 'A']);
+      document.querySelectorAll('.tier-filters input').forEach(cb => {
+        cb.checked = ['S', 'A'].includes(cb.dataset.tier);
+      });
 
       // Reset places: rebuild filters from scratch
       buildPlacesFilters();
