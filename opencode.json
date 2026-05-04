@@ -1,0 +1,49 @@
+{
+  "instructions": [
+    "AGENTS.md",
+    "WORKFLOW.md"
+  ],
+  "plugins": [
+    "superpowers"
+  ],
+  "permissions": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "bash",
+      "webfetch"
+    ],
+    "deny": [
+      "git_commit",
+      "git_push"
+    ]
+  },
+  "mcpServers": {
+    "playwright": {
+      "enabled": true,
+      "command": "npx",
+      "args": ["@anthropic-ai/playwright-mcp"]
+    },
+    "browser-use": {
+      "enabled": false,
+      "command": "npx",
+      "args": ["@browser-use/mcp"],
+      "note": "Enable only for external web automation tasks. Not for local UI QA."
+    }
+  },
+  "watcher": {
+    "ignore": [
+      ".git",
+      "node_modules",
+      "dist",
+      "build",
+      "runs",
+      "*.log"
+    ]
+  },
+  "compaction": {
+    "enabled": true,
+    "maxMessages": 100
+  }
+}

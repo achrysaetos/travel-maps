@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "=== Verify ==="
+
+FAILURES=0
+
+# --- JSON validation ---
+if [ -d "data" ]; then
+  echo "Checking JSON files..."
+  for f in data/*.json; do
+    if [ -f "$f" ]; then
+      if python3 -m json.tool "$f" > /dev/null 2>&1; then
+        echo "  OK: $f"
+      else
+        echo "  FAIL: $f is invalid JSON"
+        FAILURES=$((FAILURES + 1))
+      fi
+    fi
+  done
+else
+  echo "No data/ directory found; skipping JSON validation."
+fi
+
+# --- HTML validation (basic) ---
+if [ -f "index.html" ]; then
+  echo "Checking index.html exists... OK"
+else
+  echo "WARN: index.html not found."
+fi
+
+# --- Format / Lint / Typecheck / Build ---
+# These are placeholders for when we add a toolchain.
+# Do not silently succeed if a config exists but the tool is missing.
+
+if [ -f "package.json" ]; then
+  if command -v npm &> /dev/null; then
+    if npm run verify --silent 2>/dev/null; then
+      echo "npm verify: OK"
+    else
+      echo "npm verify: FAIL or not configured"
+      FAILURES=$((FAILURES + 1))
+    fi
+  else
+    echo "WARN: package.json exists but npm is not installed."
+  fi
+fi
+
+if [ -f "Makefile" ]; then
+  if command -v make &> /dev/null; then
+    if make verify; then
+      echo "make verify: OK"
+    else
+      echo "make verify: FAIL"
+      FAILURES=$((FAILURES + 1))
+    fi
+  else
+    echo "WARN: Makefile exists but make is not installed."
+  fi
+fi
+
+# --- Secrets check ---
+echo "Checking for common secret patterns..."
+if grep -rniE '(api[_-]?key|secret|token|password)\s*=\s*["'"'"'][^"'"'"']{8,}' --include="*.js" --include="*.html" --include="*.json" --include="*.css" . 2>/dev/null | grep -v node_modules | grep -v '.git/'; then
+  echo "  FAIL: Potential secret found in source files."
+  FAILURES=$((FAILURES + 1))
+else
+  echo "  OK: No obvious secrets detected."
+fi
+
+# --- Summary ---
+if [ "$FAILURES" -eq 0 ]; then
+  echo "=== Verify passed ==="
+  exit 0
+else
+  echo "=== Verify failed with $FAILURES error(s) ==="
+  exit 1
+fi

@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "=== Bootstrap ==="
+echo "Checking environment..."
+
+# Check for basic tools
+for tool in git python3; do
+  if ! command -v "$tool" &> /dev/null; then
+    echo "ERROR: $tool is not installed."
+    exit 1
+  fi
+done
+
+echo "Git and Python3 found."
+
+# If we add a package manager later (npm, pip, etc.), install here.
+# For v1 there are no dependencies to install.
+
+if [ -f "package.json" ]; then
+  echo "Found package.json. Run 'npm install' manually if needed."
+fi
+
+if [ -f "requirements.txt" ]; then
+  echo "Found requirements.txt. Run 'pip install -r requirements.txt' manually if needed."
+fi
+
+echo "=== Bootstrap complete ==="
+echo "Next step: run scripts/verify"
