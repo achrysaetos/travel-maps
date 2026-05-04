@@ -175,23 +175,33 @@
 
   // ─── Category filter builder ───
   function buildCategoryFilters() {
-    const categories = new Map();
+    // Gather per-category stats: total and per-tier counts
+    const catStats = new Map();
     allFeatures.forEach(f => {
       const cat = f.properties.category || 'Other';
-      const count = categories.get(cat) || 0;
-      categories.set(cat, count + 1);
+      const tier = f.properties.priority || 'C';
+      if (!catStats.has(cat)) {
+        catStats.set(cat, { total: 0, tiers: { S: 0, A: 0, B: 0, C: 0 } });
+      }
+      const stats = catStats.get(cat);
+      stats.total++;
+      if (stats.tiers[tier] !== undefined) stats.tiers[tier]++;
     });
 
-    const sortedCats = Array.from(categories.entries()).sort((a, b) => b[1] - a[1]);
+    const sortedCats = Array.from(catStats.entries()).sort((a, b) => b[1].total - a[1].total);
 
-    els.categoryFilters.innerHTML = sortedCats.map(([cat, count]) => {
+    els.categoryFilters.innerHTML = sortedCats.map(([cat, stats]) => {
       activeCategories.add(cat);
+      const tierBadges = ['S', 'A', 'B', 'C']
+        .filter(t => stats.tiers[t] > 0)
+        .map(t => `<span class="tier-count tier-${t.toLowerCase()}">${stats.tiers[t]}</span>`)
+        .join('');
       return `
         <label class="category-filter">
           <input type="checkbox" checked data-category="${escapeHtml(cat)}">
           <span class="checkmark"></span>
-          <span class="category-name">${escapeHtml(cat)}</span>
-          <span class="category-count">${count}</span>
+          <span class="category-name" title="${escapeHtml(cat)}">${escapeHtml(cat)}</span>
+          <span class="category-tier-badges">${tierBadges}</span>
         </label>
       `;
     }).join('');
@@ -204,6 +214,22 @@
         else activeCategories.delete(cat);
         updateVisibility();
       });
+    });
+
+    // Select / unselect all
+    const selectAllBtn = document.getElementById('select-all-categories');
+    const unselectAllBtn = document.getElementById('unselect-all-categories');
+
+    selectAllBtn.addEventListener('click', () => {
+      catStats.forEach((_, cat) => activeCategories.add(cat));
+      els.categoryFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+      updateVisibility();
+    });
+
+    unselectAllBtn.addEventListener('click', () => {
+      activeCategories.clear();
+      els.categoryFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+      updateVisibility();
     });
   }
 
