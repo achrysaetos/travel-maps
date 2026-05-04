@@ -1,0 +1,2813 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4905,
+          31.2402
+        ]
+      },
+      "properties": {
+        "name": "The Bund Promenade",
+        "zh": "外滩",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "1,14",
+        "why": "Shanghai's defining old-new confrontation: treaty-port finance on Puxi facing Pudong's skyline."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4897,
+          31.2394
+        ]
+      },
+      "properties": {
+        "name": "Customs House",
+        "zh": "江海关大楼",
+        "category": "Architecture / Art Deco",
+        "priority": "S",
+        "days": "1",
+        "why": "One of the most iconic Bund buildings; read the old finance empire through its facade."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4906,
+          31.2406
+        ]
+      },
+      "properties": {
+        "name": "Peace Hotel",
+        "zh": "和平饭店",
+        "category": "Architecture / Art Deco",
+        "priority": "S",
+        "days": "1,14",
+        "why": "Old Shanghai glamour, Art Deco interiors, and a classic Bund night stop."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4912,
+          31.247
+        ]
+      },
+      "properties": {
+        "name": "Waibaidu Bridge / Garden Bridge",
+        "zh": "外白渡桥",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "1,6",
+        "why": "Historic bridge connecting the Bund, Suzhou Creek, North Bund, and Hongkou memory walk."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4911,
+          31.2446
+        ]
+      },
+      "properties": {
+        "name": "Huangpu Park",
+        "zh": "黄浦公园",
+        "category": "Parks / daily life",
+        "priority": "A",
+        "days": "1",
+        "why": "Small but symbolically loaded park at the head of the Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4894,
+          31.2458
+        ]
+      },
+      "properties": {
+        "name": "Rockbund",
+        "zh": "圆明园路/洛克外滩源",
+        "category": "Architecture / Art Deco",
+        "priority": "A",
+        "days": "1,6",
+        "why": "Restored historic quarter showing preservation, luxury, and institutional architecture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4884,
+          31.2451
+        ]
+      },
+      "properties": {
+        "name": "Yuanmingyuan Road",
+        "zh": "圆明园路",
+        "category": "Architecture / Art Deco",
+        "priority": "A",
+        "days": "1",
+        "why": "Excellent Bund-Origin street for slow architectural looking."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5058,
+          31.2519
+        ]
+      },
+      "properties": {
+        "name": "North Bund Riverside",
+        "zh": "北外滩滨江",
+        "category": "Riverfront / urbanism",
+        "priority": "A",
+        "days": "6,14",
+        "why": "Best place to see Shanghai's skyline triangle: Bund, Lujiazui, and North Bund redevelopment."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.488,
+          31.251
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Postal Museum",
+        "zh": "上海邮政博物馆",
+        "category": "Museums / history",
+        "priority": "B",
+        "days": "6",
+        "why": "Underappreciated historic building on Suzhou Creek."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4801,
+          31.2362
+        ]
+      },
+      "properties": {
+        "name": "Nanjing East Road Pedestrian Street",
+        "zh": "南京东路步行街",
+        "category": "Shopping / consumer culture",
+        "priority": "A",
+        "days": "1",
+        "why": "Tourist-heavy but important for Shanghai commercial energy and neon street life."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4737,
+          31.2304
+        ]
+      },
+      "properties": {
+        "name": "People's Square",
+        "zh": "人民广场",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "1,4",
+        "why": "Civic center of central Shanghai; former racecourse area transformed into museums and public space."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4724,
+          31.2334
+        ]
+      },
+      "properties": {
+        "name": "People's Park",
+        "zh": "人民公园",
+        "category": "Parks / daily life",
+        "priority": "A",
+        "days": "4,10",
+        "why": "One of the best places to observe local social life and intergenerational city rhythms."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4705,
+          31.2302
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Museum - People's Square",
+        "zh": "上海博物馆 人民广场馆",
+        "category": "Museums / civilization",
+        "priority": "S",
+        "days": "4",
+        "why": "Core Chinese civilization museum: bronzes, ceramics, calligraphy, painting."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4754,
+          31.2327
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Urban Planning Exhibition Center",
+        "zh": "上海城市规划展示馆",
+        "category": "Urbanism / planning",
+        "priority": "S",
+        "days": "4",
+        "why": "The city-scale model and planning narrative make Shanghai's ambition legible."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4754,
+          31.2348
+        ]
+      },
+      "properties": {
+        "name": "Shanghai History Museum / Revolution Museum",
+        "zh": "上海市历史博物馆/革命历史博物馆",
+        "category": "Museums / history",
+        "priority": "S",
+        "days": "4",
+        "why": "Best single stop for Shanghai's city-origin, treaty-port, and revolutionary narrative."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.47,
+          31.2343
+        ]
+      },
+      "properties": {
+        "name": "Park Hotel",
+        "zh": "国际饭店",
+        "category": "Architecture / Art Deco",
+        "priority": "A",
+        "days": "4",
+        "why": "Landmark Art Deco tower by László Hudec; once Asia's tallest building."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4707,
+          31.2316
+        ]
+      },
+      "properties": {
+        "name": "Grand Cinema",
+        "zh": "大光明电影院",
+        "category": "Architecture / Art Deco",
+        "priority": "B",
+        "days": "4",
+        "why": "Classic cinema architecture and old Shanghai entertainment texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4814,
+          31.2322
+        ]
+      },
+      "properties": {
+        "name": "Fuzhou Road Book Street",
+        "zh": "福州路文化街",
+        "category": "Books / culture / shopping",
+        "priority": "A",
+        "days": "4,14",
+        "why": "Bookstores, stationery, publishing history, and old cultural-commerce street life."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.492,
+          31.2272
+        ]
+      },
+      "properties": {
+        "name": "Yu Garden",
+        "zh": "豫园",
+        "category": "Historic Old City / garden",
+        "priority": "S",
+        "days": "2",
+        "why": "Essential Jiangnan classical garden inside the old city."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4915,
+          31.2278
+        ]
+      },
+      "properties": {
+        "name": "Yuyuan Bazaar",
+        "zh": "豫园商城",
+        "category": "Historic Old City / commercial",
+        "priority": "A",
+        "days": "2",
+        "why": "Commercialized but visually important old-Shanghai tourist core."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4904,
+          31.2273
+        ]
+      },
+      "properties": {
+        "name": "City God Temple",
+        "zh": "城隍庙",
+        "category": "Temples / religion",
+        "priority": "S",
+        "days": "2",
+        "why": "Daoist temple and ritual-commercial center of the old city."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4914,
+          31.2281
+        ]
+      },
+      "properties": {
+        "name": "Nine-Turn Bridge + Huxinting Teahouse",
+        "zh": "九曲桥/湖心亭",
+        "category": "Historic Old City / garden",
+        "priority": "A",
+        "days": "2",
+        "why": "One of the most photographed old-city compositions; go early for space."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4863,
+          31.225
+        ]
+      },
+      "properties": {
+        "name": "Fangbang Middle Road",
+        "zh": "方浜中路",
+        "category": "Historic Old City / streets",
+        "priority": "A",
+        "days": "2",
+        "why": "Old-city street linking Yu Garden, local shops, snacks, and remaining pre-skyscraper texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4825,
+          31.2247
+        ]
+      },
+      "properties": {
+        "name": "Dajing Ge Pavilion / Old City Wall",
+        "zh": "大境阁/古城墙",
+        "category": "Historic Old City / memory",
+        "priority": "A",
+        "days": "2",
+        "why": "Rare remnant of Shanghai's old city wall; important precisely because so little remains."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.482,
+          31.2197
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Confucian Temple",
+        "zh": "上海文庙",
+        "category": "Temples / religion",
+        "priority": "A",
+        "days": "2,11",
+        "why": "Confucian ritual and education memory in the old city."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4812,
+          31.2194
+        ]
+      },
+      "properties": {
+        "name": "Laoximen",
+        "zh": "老西门",
+        "category": "Historic Old City / streets",
+        "priority": "A",
+        "days": "2",
+        "why": "Gateway into the disappearing residential texture of old Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.475,
+          31.2192
+        ]
+      },
+      "properties": {
+        "name": "Xintiandi",
+        "zh": "新天地",
+        "category": "Shikumen / lifestyle urbanism",
+        "priority": "S",
+        "days": "2,14",
+        "why": "Preserved/commercialized shikumen district; great for thinking about history as lifestyle."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4754,
+          31.219
+        ]
+      },
+      "properties": {
+        "name": "Site of the First National Congress of the CPC",
+        "zh": "中共一大会址",
+        "category": "Museums / political history",
+        "priority": "S",
+        "days": "2",
+        "why": "Central revolutionary-memory site embedded in Shanghai's most polished lifestyle quarter."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4687,
+          31.2136
+        ]
+      },
+      "properties": {
+        "name": "Sinan Mansions",
+        "zh": "思南公馆",
+        "category": "Architecture / historic villas",
+        "priority": "A",
+        "days": "2,3",
+        "why": "Historic villas reworked into restaurants, cafes, and cultural consumption."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4682,
+          31.2071
+        ]
+      },
+      "properties": {
+        "name": "Tianzifang",
+        "zh": "田子坊",
+        "category": "Shikumen / lifestyle urbanism",
+        "priority": "B",
+        "days": "2,3",
+        "why": "Touristy but useful for seeing lane-house commercialization."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4384,
+          31.2072
+        ]
+      },
+      "properties": {
+        "name": "Wukang Building",
+        "zh": "武康大楼",
+        "category": "French Concession / architecture",
+        "priority": "S",
+        "days": "3,14",
+        "why": "Most iconic human-scale Shanghai apartment building and starting point for deep walks."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4405,
+          31.209
+        ]
+      },
+      "properties": {
+        "name": "Wukang Road",
+        "zh": "武康路",
+        "category": "French Concession / streets",
+        "priority": "S",
+        "days": "3,14",
+        "why": "Plane trees, villas, cafes, old residences, and the emotional texture of Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4458,
+          31.2135
+        ]
+      },
+      "properties": {
+        "name": "Anfu Road",
+        "zh": "安福路",
+        "category": "French Concession / streets",
+        "priority": "S",
+        "days": "3,14",
+        "why": "Best street for contemporary lifestyle, cafes, boutiques, and everyday stylish Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4464,
+          31.2124
+        ]
+      },
+      "properties": {
+        "name": "Wulumuqi Middle Road",
+        "zh": "乌鲁木齐中路",
+        "category": "French Concession / streets",
+        "priority": "S",
+        "days": "3,14",
+        "why": "Excellent food, bakeries, small shops, and local-international texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4445,
+          31.2092
+        ]
+      },
+      "properties": {
+        "name": "Fuxing West Road",
+        "zh": "复兴西路",
+        "category": "French Concession / streets",
+        "priority": "S",
+        "days": "3",
+        "why": "One of the most atmospheric leafy streets in the Hengfu historic area."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4379,
+          31.2075
+        ]
+      },
+      "properties": {
+        "name": "Hunan Road",
+        "zh": "湖南路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3",
+        "why": "Quiet villas, old residences, and residential elegance."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.444,
+          31.2098
+        ]
+      },
+      "properties": {
+        "name": "Yongfu Road",
+        "zh": "永福路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3",
+        "why": "Small but dense street for leafy Shanghai lifestyle and nightlife."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4417,
+          31.2008
+        ]
+      },
+      "properties": {
+        "name": "Hengshan Road",
+        "zh": "衡山路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3,11",
+        "why": "Historic boulevard, church/villa atmosphere, and route toward Xujiahui."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4524,
+          31.2192
+        ]
+      },
+      "properties": {
+        "name": "Changle Road",
+        "zh": "长乐路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3,12",
+        "why": "Boutiques, cafes, old apartments, and everyday creative Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4553,
+          31.2198
+        ]
+      },
+      "properties": {
+        "name": "Julu Road",
+        "zh": "巨鹿路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3,12",
+        "why": "Food, shops, bars, and villas; strong lifestyle texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.451,
+          31.2202
+        ]
+      },
+      "properties": {
+        "name": "Xinle Road",
+        "zh": "新乐路",
+        "category": "French Concession / streets",
+        "priority": "B",
+        "days": "3,12",
+        "why": "Small boutiques and local creative street feel."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4545,
+          31.2094
+        ]
+      },
+      "properties": {
+        "name": "Dongping Road",
+        "zh": "东平路",
+        "category": "French Concession / streets",
+        "priority": "A",
+        "days": "3",
+        "why": "Old villas, intimate scale, and strong FFC mood."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4533,
+          31.2074
+        ]
+      },
+      "properties": {
+        "name": "Taojiang Road",
+        "zh": "桃江路",
+        "category": "French Concession / streets",
+        "priority": "B",
+        "days": "3",
+        "why": "Residential elegance and a calmer branch off the main FFC loop."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4437,
+          31.2101
+        ]
+      },
+      "properties": {
+        "name": "Ferguson Lane",
+        "zh": "武康庭",
+        "category": "French Concession / lifestyle",
+        "priority": "B",
+        "days": "3",
+        "why": "Convenient rest/cafe node while walking Wukang/Anfu."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4405,
+          31.2078
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Library",
+        "zh": "上海图书馆",
+        "category": "Books / culture / shopping",
+        "priority": "B",
+        "days": "3",
+        "why": "Civic knowledge institution anchoring the historic district."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4503,
+          31.2062
+        ]
+      },
+      "properties": {
+        "name": "Blackstone Apartments",
+        "zh": "黑石公寓",
+        "category": "Architecture / Art Deco",
+        "priority": "A",
+        "days": "3",
+        "why": "Classic old apartment architecture and music/cultural associations."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4542,
+          31.224
+        ]
+      },
+      "properties": {
+        "name": "Moller Villa",
+        "zh": "马勒别墅",
+        "category": "Architecture / historic villas",
+        "priority": "A",
+        "days": "3,11",
+        "why": "Fantasy villa and one of Shanghai's most memorable historic residences."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4704,
+          31.2139
+        ]
+      },
+      "properties": {
+        "name": "Fuxing Park",
+        "zh": "复兴公园",
+        "category": "Parks / daily life",
+        "priority": "S",
+        "days": "2,3,10",
+        "why": "Best central park for dancing, chess, retirees, and old-Shanghai daily life."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4419,
+          31.1966
+        ]
+      },
+      "properties": {
+        "name": "Xujiahui Park",
+        "zh": "徐家汇公园",
+        "category": "Parks / daily life",
+        "priority": "B",
+        "days": "3,11",
+        "why": "Good urban green break near cathedral and shopping district."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.435,
+          31.1912
+        ]
+      },
+      "properties": {
+        "name": "Xujiahui Cathedral / St. Ignatius",
+        "zh": "徐家汇天主堂",
+        "category": "Temples / religion",
+        "priority": "A",
+        "days": "11",
+        "why": "Catholic Shanghai and missionary/education history."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4453,
+          31.2234
+        ]
+      },
+      "properties": {
+        "name": "Jing'an Temple",
+        "zh": "静安寺",
+        "category": "Temples / religion",
+        "priority": "S",
+        "days": "11",
+        "why": "Ancient temple site framed by luxury malls and towers; Shanghai contrast in one frame."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4597,
+          31.2308
+        ]
+      },
+      "properties": {
+        "name": "Jing'an Sculpture Park",
+        "zh": "静安雕塑公园",
+        "category": "Parks / daily life",
+        "priority": "A",
+        "days": "10,11",
+        "why": "Central green space next to museums and dense urban fabric."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4605,
+          31.232
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Natural History Museum",
+        "zh": "上海自然博物馆",
+        "category": "Museums / science",
+        "priority": "A",
+        "days": "4,10",
+        "why": "Strong museum architecture and science stop; good contrast to art/history days."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4625,
+          31.2255
+        ]
+      },
+      "properties": {
+        "name": "Zhangyuan",
+        "zh": "张园",
+        "category": "Shikumen / lifestyle urbanism",
+        "priority": "A",
+        "days": "10,14",
+        "why": "A major restored shikumen/lifestyle redevelopment near West Nanjing Road."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4574,
+          31.2267
+        ]
+      },
+      "properties": {
+        "name": "Nanjing West Road",
+        "zh": "南京西路",
+        "category": "Shopping / consumer culture",
+        "priority": "A",
+        "days": "10,14",
+        "why": "Luxury Shanghai: malls, offices, global brands, polished urban consumption."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4615,
+          31.2269
+        ]
+      },
+      "properties": {
+        "name": "Wujiang Road",
+        "zh": "吴江路",
+        "category": "Food / snack streets",
+        "priority": "A",
+        "days": "12",
+        "why": "Convenient central food street near Jing'an / West Nanjing Road."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4416,
+          31.246
+        ]
+      },
+      "properties": {
+        "name": "Jade Buddha Temple",
+        "zh": "玉佛寺",
+        "category": "Temples / religion",
+        "priority": "A",
+        "days": "11",
+        "why": "Major active Buddhist temple with strong devotional atmosphere."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4496,
+          31.2471
+        ]
+      },
+      "properties": {
+        "name": "M50 Art District",
+        "zh": "M50创意园",
+        "category": "Art / design",
+        "priority": "A",
+        "days": "7,10",
+        "why": "Warehouse art district and industrial reuse along Suzhou Creek."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.465,
+          31.2427
+        ]
+      },
+      "properties": {
+        "name": "Suzhou Creek Walk",
+        "zh": "苏州河",
+        "category": "Riverfront / urbanism",
+        "priority": "A",
+        "days": "6,10",
+        "why": "Excellent linear walk for bridges, old warehouses, and waterfront regeneration."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4952,
+          31.2361
+        ]
+      },
+      "properties": {
+        "name": "Lujiazui Central Green",
+        "zh": "陆家嘴中心绿地",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "5",
+        "why": "Best ground-level place to absorb Pudong's skyscraper cluster."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4998,
+          31.2397
+        ]
+      },
+      "properties": {
+        "name": "Oriental Pearl Tower",
+        "zh": "东方明珠",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "5",
+        "why": "The retro-futurist symbol of Shanghai's 1990s skyline rise."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.501,
+          31.2355
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Tower",
+        "zh": "上海中心大厦",
+        "category": "S-tier landmark / urban core",
+        "priority": "S",
+        "days": "5",
+        "why": "China's tallest tower; the vertical expression of Shanghai's modern ambition."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.501,
+          31.2369
+        ]
+      },
+      "properties": {
+        "name": "Jin Mao Tower",
+        "zh": "金茂大厦",
+        "category": "Architecture / skyscrapers",
+        "priority": "A",
+        "days": "5",
+        "why": "Postmodern Chinese skyscraper icon; good contrast with Shanghai Tower and SWFC."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5028,
+          31.2367
+        ]
+      },
+      "properties": {
+        "name": "Shanghai World Financial Center",
+        "zh": "上海环球金融中心",
+        "category": "Architecture / skyscrapers",
+        "priority": "A",
+        "days": "5",
+        "why": "Another key piece of the Lujiazui skyline; useful for skyline comparison."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5014,
+          31.2406
+        ]
+      },
+      "properties": {
+        "name": "Museum of Art Pudong",
+        "zh": "浦东美术馆",
+        "category": "Art / design",
+        "priority": "A",
+        "days": "5,7",
+        "why": "Contemporary art museum with direct Bund-facing setting."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.506,
+          31.238
+        ]
+      },
+      "properties": {
+        "name": "Pudong Binjiang Avenue",
+        "zh": "浦东滨江大道",
+        "category": "Riverfront / urbanism",
+        "priority": "S",
+        "days": "5",
+        "why": "Best Pudong-side promenade for looking back at the Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5526,
+          31.2249
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Museum East",
+        "zh": "上海博物馆东馆",
+        "category": "Museums / civilization",
+        "priority": "S",
+        "days": "4,5",
+        "why": "New major museum stop for Chinese art/civilization; anchor for Pudong culture day."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5387,
+          31.2196
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Science and Technology Museum",
+        "zh": "上海科技馆",
+        "category": "Museums / science",
+        "priority": "B",
+        "days": "5",
+        "why": "Science museum near Century Park; useful if you want institutions beyond art/history."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5489,
+          31.2144
+        ]
+      },
+      "properties": {
+        "name": "Century Park",
+        "zh": "世纪公园",
+        "category": "Parks / daily life",
+        "priority": "B",
+        "days": "5,10",
+        "why": "Large Pudong park showing planned-city green space."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4935,
+          31.1858
+        ]
+      },
+      "properties": {
+        "name": "China Art Museum / China Pavilion",
+        "zh": "中华艺术宫",
+        "category": "Art / design",
+        "priority": "B",
+        "days": "7,13",
+        "why": "Former Expo 2010 China Pavilion; architecture and national-culture display."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4894,
+          31.1839
+        ]
+      },
+      "properties": {
+        "name": "World Expo Culture Park",
+        "zh": "世博文化公园",
+        "category": "Parks / daily life",
+        "priority": "B",
+        "days": "7,13",
+        "why": "Post-Expo transformation into green/cultural space."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4783,
+          31.1514
+        ]
+      },
+      "properties": {
+        "name": "Taikoo Li Qiantan",
+        "zh": "前滩太古里",
+        "category": "Shopping / consumer culture",
+        "priority": "B",
+        "days": "13",
+        "why": "New polished lifestyle development; useful for seeing post-Lujiazui Shanghai planning."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9295,
+          30.9154
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Astronomy Museum",
+        "zh": "上海天文馆",
+        "category": "Museums / science",
+        "priority": "A",
+        "days": "13",
+        "why": "Architecturally ambitious science museum in Lingang; pairs with Dishui Lake/new-city edge."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9148,
+          30.9087
+        ]
+      },
+      "properties": {
+        "name": "Dishui Lake",
+        "zh": "滴水湖",
+        "category": "Outer Shanghai / planned city",
+        "priority": "B",
+        "days": "13",
+        "why": "Planned-city edge of Shanghai; extreme contrast with old Puxi."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4743,
+          31.2439
+        ]
+      },
+      "properties": {
+        "name": "Sihang Warehouse Battle Memorial",
+        "zh": "四行仓库抗战纪念馆",
+        "category": "Museums / war memory",
+        "priority": "S",
+        "days": "6",
+        "why": "Important 1937 Battle of Shanghai memory site on Suzhou Creek."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4922,
+          31.2548
+        ]
+      },
+      "properties": {
+        "name": "1933 Old Millfun",
+        "zh": "1933老场坊",
+        "category": "Industrial reuse / architecture",
+        "priority": "A",
+        "days": "6",
+        "why": "Former slaughterhouse with dramatic concrete spatial design; strong industrial-reuse stop."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5014,
+          31.2565
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Jewish Refugees Museum",
+        "zh": "上海犹太难民纪念馆",
+        "category": "Museums / war memory",
+        "priority": "S",
+        "days": "6",
+        "why": "One of Shanghai's most meaningful WWII stories: Jewish refugees in Hongkou."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5068,
+          31.2549
+        ]
+      },
+      "properties": {
+        "name": "Tilanqiao Historic Area",
+        "zh": "提篮桥",
+        "category": "Historic streets / memory",
+        "priority": "A",
+        "days": "6",
+        "why": "Walk the surrounding refugee/old-neighborhood area, not only the museum."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4858,
+          31.2661
+        ]
+      },
+      "properties": {
+        "name": "Duolun Road Cultural Street",
+        "zh": "多伦路文化名人街",
+        "category": "Historic streets / culture",
+        "priority": "A",
+        "days": "6",
+        "why": "Literary/cultural street linked with Republican-era writers and old Hongkou."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4827,
+          31.2727
+        ]
+      },
+      "properties": {
+        "name": "Lu Xun Park",
+        "zh": "鲁迅公园",
+        "category": "Parks / daily life",
+        "priority": "A",
+        "days": "6,10",
+        "why": "Local park life plus literary memory."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4846,
+          31.2728
+        ]
+      },
+      "properties": {
+        "name": "Lu Xun Museum",
+        "zh": "鲁迅纪念馆",
+        "category": "Museums / literature",
+        "priority": "A",
+        "days": "6",
+        "why": "Key modern Chinese literary memory."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4894,
+          31.2496
+        ]
+      },
+      "properties": {
+        "name": "Broadway Mansions",
+        "zh": "上海大厦",
+        "category": "Architecture / Art Deco",
+        "priority": "A",
+        "days": "6",
+        "why": "Dramatic old tower at Suzhou Creek and the Bund edge."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.535,
+          31.262
+        ]
+      },
+      "properties": {
+        "name": "Yangpu Riverside",
+        "zh": "杨浦滨江",
+        "category": "Riverfront / urbanism",
+        "priority": "A",
+        "days": "10,13",
+        "why": "Industrial waterfront reuse; excellent urbanism contrast with the Bund and West Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.503,
+          31.2982
+        ]
+      },
+      "properties": {
+        "name": "Fudan University",
+        "zh": "复旦大学",
+        "category": "Universities / modern China",
+        "priority": "B",
+        "days": "10,13",
+        "why": "Academic Shanghai; pairs with Wujiaochang/Yangpu if you like universities."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4994,
+          31.2852
+        ]
+      },
+      "properties": {
+        "name": "Tongji University",
+        "zh": "同济大学",
+        "category": "Universities / modern China",
+        "priority": "B",
+        "days": "10,13",
+        "why": "Urbanism/architecture/engineering associations; good Yangpu add-on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5146,
+          31.3031
+        ]
+      },
+      "properties": {
+        "name": "Wujiaochang",
+        "zh": "五角场",
+        "category": "Shopping / consumer culture",
+        "priority": "B",
+        "days": "10,13",
+        "why": "Student/commercial node in northeast Shanghai, very different from FFC/Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4684,
+          31.1846
+        ]
+      },
+      "properties": {
+        "name": "West Bund Riverside",
+        "zh": "西岸滨江",
+        "category": "Riverfront / urbanism",
+        "priority": "S",
+        "days": "7",
+        "why": "Shanghai's best art-and-waterfront redevelopment corridor."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4686,
+          31.1846
+        ]
+      },
+      "properties": {
+        "name": "Long Museum West Bund",
+        "zh": "龙美术馆 西岸馆",
+        "category": "Art / design",
+        "priority": "S",
+        "days": "7",
+        "why": "Major private art museum and anchor of West Bund's cultural identity."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4634,
+          31.1798
+        ]
+      },
+      "properties": {
+        "name": "Tank Shanghai",
+        "zh": "油罐艺术中心",
+        "category": "Art / design",
+        "priority": "A",
+        "days": "7",
+        "why": "Oil-tank adaptive reuse; great symbol of industrial-to-cultural Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4664,
+          31.1808
+        ]
+      },
+      "properties": {
+        "name": "Yuz Museum",
+        "zh": "余德耀美术馆",
+        "category": "Art / design",
+        "priority": "A",
+        "days": "7",
+        "why": "Large-scale contemporary art venue in West Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4649,
+          31.1842
+        ]
+      },
+      "properties": {
+        "name": "West Bund Museum",
+        "zh": "西岸美术馆",
+        "category": "Art / design",
+        "priority": "A",
+        "days": "7",
+        "why": "International-facing museum on West Bund."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4678,
+          31.1792
+        ]
+      },
+      "properties": {
+        "name": "Start Museum",
+        "zh": "星美术馆",
+        "category": "Art / design",
+        "priority": "B",
+        "days": "7",
+        "why": "Another node in the West Bund contemporary-art cluster."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4893,
+          31.203
+        ]
+      },
+      "properties": {
+        "name": "Power Station of Art",
+        "zh": "上海当代艺术博物馆",
+        "category": "Art / design",
+        "priority": "S",
+        "days": "7",
+        "why": "Former power station turned contemporary art museum; one of Shanghai's best reuse projects."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4895,
+          31.1803
+        ]
+      },
+      "properties": {
+        "name": "Houtan Park",
+        "zh": "后滩公园",
+        "category": "Parks / daily life",
+        "priority": "B",
+        "days": "7,13",
+        "why": "Post-industrial ecological park along the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.449,
+          31.1497
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Botanical Garden",
+        "zh": "上海植物园",
+        "category": "Parks / nature",
+        "priority": "B",
+        "days": "7,13",
+        "why": "Good southern-city nature add-on if you want slower green time."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4525,
+          31.1752
+        ]
+      },
+      "properties": {
+        "name": "Longhua Temple",
+        "zh": "龙华寺",
+        "category": "Temples / religion",
+        "priority": "S",
+        "days": "11",
+        "why": "Older, more atmospheric temple complex; major Buddhist site."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4485,
+          31.1762
+        ]
+      },
+      "properties": {
+        "name": "Longhua Martyrs Cemetery",
+        "zh": "龙华烈士陵园",
+        "category": "Museums / political history",
+        "priority": "A",
+        "days": "11",
+        "why": "Revolutionary martyr memory; pairs with Longhua Temple for layered meaning."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4729,
+          31.2353
+        ]
+      },
+      "properties": {
+        "name": "Huanghe Road Food Street",
+        "zh": "黄河路美食街",
+        "category": "Food / snack streets",
+        "priority": "S",
+        "days": "12",
+        "why": "Classic central food street near People's Square; good for xiaolongbao/shengjian crawl."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4807,
+          31.2255
+        ]
+      },
+      "properties": {
+        "name": "Yunnan South Road Food Street",
+        "zh": "云南南路美食街",
+        "category": "Food / snack streets",
+        "priority": "S",
+        "days": "12",
+        "why": "Old snack-street backbone near Old City/People's Square."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.478,
+          31.2147
+        ]
+      },
+      "properties": {
+        "name": "Zhaozhou Road",
+        "zh": "肇周路",
+        "category": "Food / local texture",
+        "priority": "A",
+        "days": "12",
+        "why": "Local food street energy south of Xintiandi."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4292,
+          31.2146
+        ]
+      },
+      "properties": {
+        "name": "Dingxi Road",
+        "zh": "定西路",
+        "category": "Food / local texture",
+        "priority": "B",
+        "days": "10,12",
+        "why": "Neighborhood food street vibe outside the tourist core."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4431,
+          31.1903
+        ]
+      },
+      "properties": {
+        "name": "Tianyaoqiao Road",
+        "zh": "天钥桥路",
+        "category": "Food / local texture",
+        "priority": "B",
+        "days": "11,12",
+        "why": "Food options near Xujiahui; useful after cathedral/park route."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4742,
+          31.2364
+        ]
+      },
+      "properties": {
+        "name": "Jia Jia Tang Bao",
+        "zh": "佳家汤包",
+        "category": "Food / classic shops",
+        "priority": "S",
+        "days": "12",
+        "why": "Classic soup dumpling stop near People's Square."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4916,
+          31.2278
+        ]
+      },
+      "properties": {
+        "name": "Nanxiang Steamed Bun - Yuyuan",
+        "zh": "南翔馒头店",
+        "category": "Food / classic shops",
+        "priority": "S",
+        "days": "2,12",
+        "why": "Historic/tourist-famous xiaolongbao institution inside the Yuyuan area."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4742,
+          31.2291
+        ]
+      },
+      "properties": {
+        "name": "Da Hu Chun",
+        "zh": "大壶春",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Old-school shengjianbao style; compare with Xiao Yang."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.471,
+          31.2318
+        ]
+      },
+      "properties": {
+        "name": "Xiao Yang Shengjian",
+        "zh": "小杨生煎",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Popular pan-fried bun chain; useful baseline for shengjian."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4786,
+          31.2357
+        ]
+      },
+      "properties": {
+        "name": "Shen Da Cheng",
+        "zh": "沈大成",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Old brand for pastries, noodles, and Shanghainese snacks."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4569,
+          31.2208
+        ]
+      },
+      "properties": {
+        "name": "Guang Ming Cun",
+        "zh": "光明邨大酒家",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Old Shanghai bakery/restaurant energy; often queue-worthy."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.449,
+          31.2078
+        ]
+      },
+      "properties": {
+        "name": "Lao Jesse",
+        "zh": "老吉士",
+        "category": "Food / Shanghainese cuisine",
+        "priority": "S",
+        "days": "12",
+        "why": "Classic Shanghainese cooking; reserve if you want a meaningful benbang meal."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.443,
+          31.2202
+        ]
+      },
+      "properties": {
+        "name": "Fu 1088",
+        "zh": "福1088",
+        "category": "Food / Shanghainese cuisine",
+        "priority": "A",
+        "days": "12",
+        "why": "Refined villa-style Shanghainese meal; good for a more polished dinner."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4669,
+          31.2184
+        ]
+      },
+      "properties": {
+        "name": "A Niang Mian",
+        "zh": "阿娘面",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Classic yellow croaker noodle reference point."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4571,
+          31.2254
+        ]
+      },
+      "properties": {
+        "name": "Wei Xiang Zhai",
+        "zh": "味香斋",
+        "category": "Food / classic shops",
+        "priority": "A",
+        "days": "12",
+        "why": "Sesame noodles/local snack institution near Huaihai area."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.461,
+          31.222
+        ]
+      },
+      "properties": {
+        "name": "Deda Western Restaurant",
+        "zh": "德大西菜社",
+        "category": "Food / old Shanghai western",
+        "priority": "B",
+        "days": "12",
+        "why": "Old-school Shanghai Western food, a treaty-port cultural echo."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5001,
+          31.2119
+        ]
+      },
+      "properties": {
+        "name": "South Bund Fabric Market",
+        "zh": "南外滩轻纺面料市场",
+        "category": "Shopping / craft",
+        "priority": "A",
+        "days": "14",
+        "why": "Tailored shirts/jackets/fabric shopping; practical and memorable."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4075,
+          31.2166
+        ]
+      },
+      "properties": {
+        "name": "Tianshan Tea City",
+        "zh": "天山茶城",
+        "category": "Shopping / tea",
+        "priority": "A",
+        "days": "14",
+        "why": "Tea-shopping stop if you want meaningful gifts to bring home."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4553,
+          31.2266
+        ]
+      },
+      "properties": {
+        "name": "Plaza 66",
+        "zh": "恒隆广场",
+        "category": "Shopping / consumer culture",
+        "priority": "A",
+        "days": "10,14",
+        "why": "Top-end luxury mall; sharp contrast with old lanes and food streets."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.463,
+          31.2268
+        ]
+      },
+      "properties": {
+        "name": "HKRI Taikoo Hui",
+        "zh": "兴业太古汇",
+        "category": "Shopping / consumer culture",
+        "priority": "A",
+        "days": "10,14",
+        "why": "High-design mall/office/lifestyle complex in Jing'an."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4585,
+          31.2179
+        ]
+      },
+      "properties": {
+        "name": "IAPM Mall",
+        "zh": "环贸iapm",
+        "category": "Shopping / consumer culture",
+        "priority": "A",
+        "days": "3,12,14",
+        "why": "Best-located upscale mall near FFC/Huaihai for food and late shopping."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4748,
+          31.2206
+        ]
+      },
+      "properties": {
+        "name": "K11 Art Mall",
+        "zh": "K11购物艺术中心",
+        "category": "Shopping / art / consumer culture",
+        "priority": "B",
+        "days": "2,14",
+        "why": "Art-shopping hybrid, useful for Shanghai lifestyle branding."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4602,
+          31.2212
+        ]
+      },
+      "properties": {
+        "name": "TX Huaihai",
+        "zh": "TX淮海",
+        "category": "Shopping / youth culture",
+        "priority": "B",
+        "days": "3,14",
+        "why": "Youth/creative retail signal on Huaihai Road."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4166,
+          31.2094
+        ]
+      },
+      "properties": {
+        "name": "Columbia Circle",
+        "zh": "上生新所",
+        "category": "Shopping / lifestyle urbanism",
+        "priority": "A",
+        "days": "10,14",
+        "why": "Historic compound turned lifestyle district; good west-of-FFC add-on."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.425,
+          31.2243
+        ]
+      },
+      "properties": {
+        "name": "Zhongshan Park",
+        "zh": "中山公园",
+        "category": "Parks / daily life",
+        "priority": "B",
+        "days": "10",
+        "why": "Local park life in Changning, away from the tourist core."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.548,
+          31.321
+        ]
+      },
+      "properties": {
+        "name": "Gongqing Forest Park",
+        "zh": "共青森林公园",
+        "category": "Parks / nature",
+        "priority": "B",
+        "days": "13",
+        "why": "Large forest park for a green break and local leisure culture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1841,
+          31.0813
+        ]
+      },
+      "properties": {
+        "name": "Chenshan Botanical Garden",
+        "zh": "辰山植物园",
+        "category": "Parks / nature",
+        "priority": "A",
+        "days": "13",
+        "why": "Excellent outer-Shanghai nature stop; pairs with Sheshan/Guangfulin."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.19,
+          31.0965
+        ]
+      },
+      "properties": {
+        "name": "Sheshan Basilica",
+        "zh": "佘山圣母大殿",
+        "category": "Temples / religion",
+        "priority": "A",
+        "days": "13",
+        "why": "Major Catholic pilgrimage site on Shanghai's rare hill country."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2144,
+          31.0649
+        ]
+      },
+      "properties": {
+        "name": "Guangfulin Cultural Relics Park",
+        "zh": "广富林文化遗址",
+        "category": "Outer Shanghai / history",
+        "priority": "A",
+        "days": "13",
+        "why": "Archaeology/cultural-history site in Songjiang; pairs with Chenshan/Sheshan."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1932,
+          31.0349
+        ]
+      },
+      "properties": {
+        "name": "Thames Town",
+        "zh": "泰晤士小镇",
+        "category": "Outer Shanghai / planned city",
+        "priority": "B",
+        "days": "13",
+        "why": "Surreal planned-town imitation urbanism; meaningful if you like odd city-building experiments."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9645,
+          31.5166
+        ]
+      },
+      "properties": {
+        "name": "Dongtan Wetland - Chongming",
+        "zh": "东滩湿地",
+        "category": "Parks / nature",
+        "priority": "B",
+        "days": "13",
+        "why": "Birds/wetland/nature Shanghai; very different from central urbanism."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.267,
+          31.723
+        ]
+      },
+      "properties": {
+        "name": "Xisha Mingzhu Lake",
+        "zh": "西沙明珠湖",
+        "category": "Parks / nature",
+        "priority": "C",
+        "days": "13",
+        "why": "Chongming nature/wetland option if you want outer-island slowness."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0476,
+          31.1076
+        ]
+      },
+      "properties": {
+        "name": "Zhujiajiao Ancient Town",
+        "zh": "朱家角古镇",
+        "category": "Water towns / old towns",
+        "priority": "S",
+        "days": "8",
+        "why": "Best Shanghai water-town trip: canals, bridges, hand boats, old lanes."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3507,
+          31.1558
+        ]
+      },
+      "properties": {
+        "name": "Qibao Old Street",
+        "zh": "七宝老街",
+        "category": "Water towns / old towns",
+        "priority": "A",
+        "days": "8",
+        "why": "Easiest metro-accessible old town; more compact and commercial than Zhujiajiao."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0121,
+          30.8898
+        ]
+      },
+      "properties": {
+        "name": "Fengjing Ancient Town",
+        "zh": "枫泾古镇",
+        "category": "Water towns / old towns",
+        "priority": "B",
+        "days": "8,13",
+        "why": "Further-out water town with older Jiangnan texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.6488,
+          31.0456
+        ]
+      },
+      "properties": {
+        "name": "Xinchang Ancient Town",
+        "zh": "新场古镇",
+        "category": "Water towns / old towns",
+        "priority": "B",
+        "days": "8,13",
+        "why": "Old town in Pudong; more local/less core than Zhujiajiao."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.323,
+          31.296
+        ]
+      },
+      "properties": {
+        "name": "Nanxiang Old Street",
+        "zh": "南翔老街",
+        "category": "Water towns / old towns",
+        "priority": "B",
+        "days": "8,13",
+        "why": "Historic old street and xiaolongbao association."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.52,
+          31.0832
+        ]
+      },
+      "properties": {
+        "name": "Zhaojialou Ancient Town",
+        "zh": "召稼楼古镇",
+        "category": "Water towns / old towns",
+        "priority": "B",
+        "days": "8,13",
+        "why": "Old-town option in Minhang/Pudong edge."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2925,
+          31.1888
+        ]
+      },
+      "properties": {
+        "name": "Panlong Tiandi",
+        "zh": "蟠龙天地",
+        "category": "Water towns / lifestyle urbanism",
+        "priority": "A",
+        "days": "8,14",
+        "why": "Redeveloped old-town/lifestyle hybrid; highly relevant for modern heritage packaging."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.227,
+          31.01
+        ]
+      },
+      "properties": {
+        "name": "Songjiang Old Town",
+        "zh": "松江老城",
+        "category": "Water towns / old towns",
+        "priority": "B",
+        "days": "13",
+        "why": "Older Shanghai-region history beyond the central city."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.657,
+          31.144
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Disneyland",
+        "zh": "上海迪士尼度假区",
+        "category": "Entertainment / leisure",
+        "priority": "B",
+        "days": "Optional",
+        "why": "Not deep old-Shanghai, but meaningful for modern Chinese family leisure and IP culture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.663,
+          31.1458
+        ]
+      },
+      "properties": {
+        "name": "Disneytown",
+        "zh": "迪士尼小镇",
+        "category": "Entertainment / leisure",
+        "priority": "C",
+        "days": "Optional",
+        "why": "Good if you go to Disneyland or want themed leisure without full park day."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.164,
+          30.8395
+        ]
+      },
+      "properties": {
+        "name": "LEGOLAND Shanghai Resort",
+        "zh": "上海乐高乐园度假区",
+        "category": "Entertainment / leisure",
+        "priority": "C",
+        "days": "Optional",
+        "why": "Modern theme-park China; only if personally interesting."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.927,
+          30.9125
+        ]
+      },
+      "properties": {
+        "name": "Shanghai Haichang Ocean Park",
+        "zh": "上海海昌海洋公园",
+        "category": "Entertainment / leisure",
+        "priority": "C",
+        "days": "13/Optional",
+        "why": "Theme-park/aquarium leisure near Lingang/Dishui Lake."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.214,
+          31.094
+        ]
+      },
+      "properties": {
+        "name": "Happy Valley Shanghai",
+        "zh": "上海欢乐谷",
+        "category": "Entertainment / leisure",
+        "priority": "C",
+        "days": "Optional",
+        "why": "Local amusement-park culture; only if you enjoy rides."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4905,
+          31.2407
+        ]
+      },
+      "properties": {
+        "name": "Peace Hotel Jazz Bar",
+        "zh": "和平饭店爵士酒吧",
+        "category": "Nightlife / performance",
+        "priority": "A",
+        "days": "1,14",
+        "why": "Classic old-Shanghai nightlife reference point."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.458,
+          31.2183
+        ]
+      },
+      "properties": {
+        "name": "JZ Club",
+        "zh": "JZ Club",
+        "category": "Nightlife / performance",
+        "priority": "A",
+        "days": "3,12,14",
+        "why": "Live jazz/music scene in modern Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4545,
+          31.271
+        ]
+      },
+      "properties": {
+        "name": "ERA / Shanghai Acrobatic Show area",
+        "zh": "上海杂技/时空之旅",
+        "category": "Nightlife / performance",
+        "priority": "B",
+        "days": "Optional",
+        "why": "Acrobatics is touristy but culturally memorable if you want a show."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5853,
+          31.2989
+        ]
+      },
+      "properties": {
+        "name": "Suzhou - Old City / Gardens",
+        "zh": "苏州",
+        "category": "Day trips beyond Shanghai",
+        "priority": "S",
+        "days": "9",
+        "why": "Best high-speed rail day trip for classical gardens, canals, and Jiangnan literati culture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.624,
+          31.324
+        ]
+      },
+      "properties": {
+        "name": "Humble Administrator's Garden",
+        "zh": "拙政园",
+        "category": "Day trips beyond Shanghai",
+        "priority": "S",
+        "days": "9",
+        "why": "Suzhou's essential classical garden; excellent Shanghai contrast."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.63,
+          31.3158
+        ]
+      },
+      "properties": {
+        "name": "Pingjiang Road",
+        "zh": "平江路",
+        "category": "Day trips beyond Shanghai",
+        "priority": "S",
+        "days": "9",
+        "why": "Canal street, old houses, snacks, and walkable Jiangnan texture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.147,
+          30.246
+        ]
+      },
+      "properties": {
+        "name": "Hangzhou - West Lake",
+        "zh": "杭州西湖",
+        "category": "Day trips beyond Shanghai",
+        "priority": "S",
+        "days": "Optional",
+        "why": "Most meaningful nearby city if you can spare a full day or overnight."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.099,
+          30.22
+        ]
+      },
+      "properties": {
+        "name": "Longjing Tea Fields",
+        "zh": "龙井茶田",
+        "category": "Day trips beyond Shanghai",
+        "priority": "A",
+        "days": "Optional",
+        "why": "Tea landscape and quiet Zhejiang culture beyond Shanghai."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4925,
+          30.7465
+        ]
+      },
+      "properties": {
+        "name": "Wuzhen Water Town",
+        "zh": "乌镇",
+        "category": "Day trips beyond Shanghai",
+        "priority": "A",
+        "days": "Optional",
+        "why": "Polished but atmospheric water town; stronger as overnight than rushed day."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7217,
+          31.1614
+        ]
+      },
+      "properties": {
+        "name": "Tongli Water Town",
+        "zh": "同里",
+        "category": "Day trips beyond Shanghai",
+        "priority": "A",
+        "days": "Optional",
+        "why": "Water-town alternative near Suzhou; calmer than some famous towns."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8443,
+          31.1178
+        ]
+      },
+      "properties": {
+        "name": "Zhouzhuang Water Town",
+        "zh": "周庄",
+        "category": "Day trips beyond Shanghai",
+        "priority": "B",
+        "days": "Optional",
+        "why": "Iconic but touristy water town; choose if you want the classic postcard version."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4301,
+          30.8729
+        ]
+      },
+      "properties": {
+        "name": "Nanxun Ancient Town",
+        "zh": "南浔古镇",
+        "category": "Day trips beyond Shanghai",
+        "priority": "A",
+        "days": "Optional",
+        "why": "Elegant water town with strong mansion/canal texture; often more rewarding than the obvious options."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.581,
+          30.0008
+        ]
+      },
+      "properties": {
+        "name": "Shaoxing",
+        "zh": "绍兴",
+        "category": "Day trips beyond Shanghai",
+        "priority": "B",
+        "days": "Optional",
+        "why": "Canals, rice wine, Lu Xun, and Zhejiang old-city culture."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7969,
+          32.0603
+        ]
+      },
+      "properties": {
+        "name": "Nanjing",
+        "zh": "南京",
+        "category": "Day trips beyond Shanghai",
+        "priority": "A",
+        "days": "Optional",
+        "why": "Dynastic capital, Republican history, WWII memory; historically huge but better as overnight."
+      }
+    }
+  ]
+}

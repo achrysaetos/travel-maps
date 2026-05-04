@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>Shanghai Meaning Map</name>
+<Style id="priS"><IconStyle><color>ff0000ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/S.png</href></Icon></IconStyle></Style>
+<Style id="priA"><IconStyle><color>ff00a5ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/A.png</href></Icon></IconStyle></Style>
+<Style id="priB"><IconStyle><color>ffff0000</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/B.png</href></Icon></IconStyle></Style>
+<Style id="priC"><IconStyle><color>ff777777</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/C.png</href></Icon></IconStyle></Style>
+<Placemark>
+<name>The Bund Promenade - 外滩</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 1,14<br/>Best use: Sunrise + night<br/><br/>Shanghai's defining old-new confrontation: treaty-port finance on Puxi facing Pudong's skyline.]]></description>
+<Point><coordinates>121.4905,31.2402,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Customs House - 江海关大楼</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Architecture / Art Deco<br/>Suggested day: 1<br/>Best use: Bund walk<br/><br/>One of the most iconic Bund buildings; read the old finance empire through its facade.]]></description>
+<Point><coordinates>121.4897,31.2394,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Peace Hotel - 和平饭店</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Architecture / Art Deco<br/>Suggested day: 1,14<br/>Best use: Night / jazz<br/><br/>Old Shanghai glamour, Art Deco interiors, and a classic Bund night stop.]]></description>
+<Point><coordinates>121.4906,31.2406,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Waibaidu Bridge / Garden Bridge - 外白渡桥</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 1,6<br/>Best use: Morning/evening<br/><br/>Historic bridge connecting the Bund, Suzhou Creek, North Bund, and Hongkou memory walk.]]></description>
+<Point><coordinates>121.4912,31.247,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Huangpu Park - 黄浦公园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Parks / daily life<br/>Suggested day: 1<br/>Best use: Bund walk<br/><br/>Small but symbolically loaded park at the head of the Bund.]]></description>
+<Point><coordinates>121.4911,31.2446,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Rockbund - 圆明园路/洛克外滩源</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / Art Deco<br/>Suggested day: 1,6<br/>Best use: Bund extension<br/><br/>Restored historic quarter showing preservation, luxury, and institutional architecture.]]></description>
+<Point><coordinates>121.4894,31.2458,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yuanmingyuan Road - 圆明园路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / Art Deco<br/>Suggested day: 1<br/>Best use: Bund extension<br/><br/>Excellent Bund-Origin street for slow architectural looking.]]></description>
+<Point><coordinates>121.4884,31.2451,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>North Bund Riverside - 北外滩滨江</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Riverfront / urbanism<br/>Suggested day: 6,14<br/>Best use: Sunset/night<br/><br/>Best place to see Shanghai's skyline triangle: Bund, Lujiazui, and North Bund redevelopment.]]></description>
+<Point><coordinates>121.5058,31.2519,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Postal Museum - 上海邮政博物馆</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Museums / history<br/>Suggested day: 6<br/>Best use: Hongkou/Bund add-on<br/><br/>Underappreciated historic building on Suzhou Creek.]]></description>
+<Point><coordinates>121.488,31.251,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanjing East Road Pedestrian Street - 南京东路步行街</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / consumer culture<br/>Suggested day: 1<br/>Best use: Evening<br/><br/>Tourist-heavy but important for Shanghai commercial energy and neon street life.]]></description>
+<Point><coordinates>121.4801,31.2362,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>People's Square - 人民广场</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 1,4<br/>Best use: Museum/planning day<br/><br/>Civic center of central Shanghai; former racecourse area transformed into museums and public space.]]></description>
+<Point><coordinates>121.4737,31.2304,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>People's Park - 人民公园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Parks / daily life<br/>Suggested day: 4,10<br/>Best use: Weekend/daytime<br/><br/>One of the best places to observe local social life and intergenerational city rhythms.]]></description>
+<Point><coordinates>121.4724,31.2334,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Museum - People's Square - 上海博物馆 人民广场馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / civilization<br/>Suggested day: 4<br/>Best use: 2-4 hrs<br/><br/>Core Chinese civilization museum: bronzes, ceramics, calligraphy, painting.]]></description>
+<Point><coordinates>121.4705,31.2302,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Urban Planning Exhibition Center - 上海城市规划展示馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Urbanism / planning<br/>Suggested day: 4<br/>Best use: 1.5-2 hrs<br/><br/>The city-scale model and planning narrative make Shanghai's ambition legible.]]></description>
+<Point><coordinates>121.4754,31.2327,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai History Museum / Revolution Museum - 上海市历史博物馆/革命历史博物馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / history<br/>Suggested day: 4<br/>Best use: 2 hrs<br/><br/>Best single stop for Shanghai's city-origin, treaty-port, and revolutionary narrative.]]></description>
+<Point><coordinates>121.4754,31.2348,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Park Hotel - 国际饭店</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / Art Deco<br/>Suggested day: 4<br/>Best use: People's Square walk<br/><br/>Landmark Art Deco tower by László Hudec; once Asia's tallest building.]]></description>
+<Point><coordinates>121.47,31.2343,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Grand Cinema - 大光明电影院</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Architecture / Art Deco<br/>Suggested day: 4<br/>Best use: People's Square walk<br/><br/>Classic cinema architecture and old Shanghai entertainment texture.]]></description>
+<Point><coordinates>121.4707,31.2316,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fuzhou Road Book Street - 福州路文化街</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Books / culture / shopping<br/>Suggested day: 4,14<br/>Best use: Afternoon<br/><br/>Bookstores, stationery, publishing history, and old cultural-commerce street life.]]></description>
+<Point><coordinates>121.4814,31.2322,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yu Garden - 豫园</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Historic Old City / garden<br/>Suggested day: 2<br/>Best use: Early morning<br/><br/>Essential Jiangnan classical garden inside the old city.]]></description>
+<Point><coordinates>121.492,31.2272,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yuyuan Bazaar - 豫园商城</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic Old City / commercial<br/>Suggested day: 2<br/>Best use: Late morning/evening<br/><br/>Commercialized but visually important old-Shanghai tourist core.]]></description>
+<Point><coordinates>121.4915,31.2278,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>City God Temple - 城隍庙</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Temples / religion<br/>Suggested day: 2<br/>Best use: Old City day<br/><br/>Daoist temple and ritual-commercial center of the old city.]]></description>
+<Point><coordinates>121.4904,31.2273,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nine-Turn Bridge + Huxinting Teahouse - 九曲桥/湖心亭</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic Old City / garden<br/>Suggested day: 2<br/>Best use: Old City day<br/><br/>One of the most photographed old-city compositions; go early for space.]]></description>
+<Point><coordinates>121.4914,31.2281,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fangbang Middle Road - 方浜中路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic Old City / streets<br/>Suggested day: 2<br/>Best use: Old City walk<br/><br/>Old-city street linking Yu Garden, local shops, snacks, and remaining pre-skyscraper texture.]]></description>
+<Point><coordinates>121.4863,31.225,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Dajing Ge Pavilion / Old City Wall - 大境阁/古城墙</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic Old City / memory<br/>Suggested day: 2<br/>Best use: Old City walk<br/><br/>Rare remnant of Shanghai's old city wall; important precisely because so little remains.]]></description>
+<Point><coordinates>121.4825,31.2247,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Confucian Temple - 上海文庙</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Temples / religion<br/>Suggested day: 2,11<br/>Best use: Old City/temple day<br/><br/>Confucian ritual and education memory in the old city.]]></description>
+<Point><coordinates>121.482,31.2197,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Laoximen - 老西门</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic Old City / streets<br/>Suggested day: 2<br/>Best use: Old City walk<br/><br/>Gateway into the disappearing residential texture of old Shanghai.]]></description>
+<Point><coordinates>121.4812,31.2194,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xintiandi - 新天地</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Shikumen / lifestyle urbanism<br/>Suggested day: 2,14<br/>Best use: Late afternoon/evening<br/><br/>Preserved/commercialized shikumen district; great for thinking about history as lifestyle.]]></description>
+<Point><coordinates>121.475,31.2192,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Site of the First National Congress of the CPC - 中共一大会址</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / political history<br/>Suggested day: 2<br/>Best use: Xintiandi walk<br/><br/>Central revolutionary-memory site embedded in Shanghai's most polished lifestyle quarter.]]></description>
+<Point><coordinates>121.4754,31.219,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Sinan Mansions - 思南公馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / historic villas<br/>Suggested day: 2,3<br/>Best use: Evening<br/><br/>Historic villas reworked into restaurants, cafes, and cultural consumption.]]></description>
+<Point><coordinates>121.4687,31.2136,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tianzifang - 田子坊</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Shikumen / lifestyle urbanism<br/>Suggested day: 2,3<br/>Best use: Short visit<br/><br/>Touristy but useful for seeing lane-house commercialization.]]></description>
+<Point><coordinates>121.4682,31.2071,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wukang Building - 武康大楼</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: French Concession / architecture<br/>Suggested day: 3,14<br/>Best use: Morning/blue hour<br/><br/>Most iconic human-scale Shanghai apartment building and starting point for deep walks.]]></description>
+<Point><coordinates>121.4384,31.2072,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wukang Road - 武康路</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: French Concession / streets<br/>Suggested day: 3,14<br/>Best use: Slow walk<br/><br/>Plane trees, villas, cafes, old residences, and the emotional texture of Shanghai.]]></description>
+<Point><coordinates>121.4405,31.209,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Anfu Road - 安福路</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: French Concession / streets<br/>Suggested day: 3,14<br/>Best use: Afternoon<br/><br/>Best street for contemporary lifestyle, cafes, boutiques, and everyday stylish Shanghai.]]></description>
+<Point><coordinates>121.4458,31.2135,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wulumuqi Middle Road - 乌鲁木齐中路</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: French Concession / streets<br/>Suggested day: 3,14<br/>Best use: Snack/cafe walk<br/><br/>Excellent food, bakeries, small shops, and local-international texture.]]></description>
+<Point><coordinates>121.4464,31.2124,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fuxing West Road - 复兴西路</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: French Concession / streets<br/>Suggested day: 3<br/>Best use: Slow walk<br/><br/>One of the most atmospheric leafy streets in the Hengfu historic area.]]></description>
+<Point><coordinates>121.4445,31.2092,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Hunan Road - 湖南路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3<br/>Best use: Wukang loop<br/><br/>Quiet villas, old residences, and residential elegance.]]></description>
+<Point><coordinates>121.4379,31.2075,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yongfu Road - 永福路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3<br/>Best use: Cafe/bar walk<br/><br/>Small but dense street for leafy Shanghai lifestyle and nightlife.]]></description>
+<Point><coordinates>121.444,31.2098,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Hengshan Road - 衡山路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3,11<br/>Best use: Evening<br/><br/>Historic boulevard, church/villa atmosphere, and route toward Xujiahui.]]></description>
+<Point><coordinates>121.4417,31.2008,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Changle Road - 长乐路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3,12<br/>Best use: Shopping/food<br/><br/>Boutiques, cafes, old apartments, and everyday creative Shanghai.]]></description>
+<Point><coordinates>121.4524,31.2192,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Julu Road - 巨鹿路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3,12<br/>Best use: Afternoon/evening<br/><br/>Food, shops, bars, and villas; strong lifestyle texture.]]></description>
+<Point><coordinates>121.4553,31.2198,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xinle Road - 新乐路</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: French Concession / streets<br/>Suggested day: 3,12<br/>Best use: Short detour<br/><br/>Small boutiques and local creative street feel.]]></description>
+<Point><coordinates>121.451,31.2202,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Dongping Road - 东平路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: French Concession / streets<br/>Suggested day: 3<br/>Best use: Quiet walk<br/><br/>Old villas, intimate scale, and strong FFC mood.]]></description>
+<Point><coordinates>121.4545,31.2094,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Taojiang Road - 桃江路</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: French Concession / streets<br/>Suggested day: 3<br/>Best use: Quiet walk<br/><br/>Residential elegance and a calmer branch off the main FFC loop.]]></description>
+<Point><coordinates>121.4533,31.2074,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Ferguson Lane - 武康庭</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: French Concession / lifestyle<br/>Suggested day: 3<br/>Best use: Coffee/rest<br/><br/>Convenient rest/cafe node while walking Wukang/Anfu.]]></description>
+<Point><coordinates>121.4437,31.2101,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Library - 上海图书馆</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Books / culture / shopping<br/>Suggested day: 3<br/>Best use: Quiet add-on<br/><br/>Civic knowledge institution anchoring the historic district.]]></description>
+<Point><coordinates>121.4405,31.2078,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Blackstone Apartments - 黑石公寓</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / Art Deco<br/>Suggested day: 3<br/>Best use: Architecture walk<br/><br/>Classic old apartment architecture and music/cultural associations.]]></description>
+<Point><coordinates>121.4503,31.2062,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Moller Villa - 马勒别墅</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / historic villas<br/>Suggested day: 3,11<br/>Best use: Architecture walk<br/><br/>Fantasy villa and one of Shanghai's most memorable historic residences.]]></description>
+<Point><coordinates>121.4542,31.224,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fuxing Park - 复兴公园</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Parks / daily life<br/>Suggested day: 2,3,10<br/>Best use: Morning<br/><br/>Best central park for dancing, chess, retirees, and old-Shanghai daily life.]]></description>
+<Point><coordinates>121.4704,31.2139,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xujiahui Park - 徐家汇公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / daily life<br/>Suggested day: 3,11<br/>Best use: Rest stop<br/><br/>Good urban green break near cathedral and shopping district.]]></description>
+<Point><coordinates>121.4419,31.1966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xujiahui Cathedral / St. Ignatius - 徐家汇天主堂</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Temples / religion<br/>Suggested day: 11<br/>Best use: Temple/religion day<br/><br/>Catholic Shanghai and missionary/education history.]]></description>
+<Point><coordinates>121.435,31.1912,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Jing'an Temple - 静安寺</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Temples / religion<br/>Suggested day: 11<br/>Best use: Morning/evening<br/><br/>Ancient temple site framed by luxury malls and towers; Shanghai contrast in one frame.]]></description>
+<Point><coordinates>121.4453,31.2234,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Jing'an Sculpture Park - 静安雕塑公园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Parks / daily life<br/>Suggested day: 10,11<br/>Best use: Morning<br/><br/>Central green space next to museums and dense urban fabric.]]></description>
+<Point><coordinates>121.4597,31.2308,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Natural History Museum - 上海自然博物馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Museums / science<br/>Suggested day: 4,10<br/>Best use: 2-3 hrs<br/><br/>Strong museum architecture and science stop; good contrast to art/history days.]]></description>
+<Point><coordinates>121.4605,31.232,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhangyuan - 张园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shikumen / lifestyle urbanism<br/>Suggested day: 10,14<br/>Best use: Evening<br/><br/>A major restored shikumen/lifestyle redevelopment near West Nanjing Road.]]></description>
+<Point><coordinates>121.4625,31.2255,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanjing West Road - 南京西路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / consumer culture<br/>Suggested day: 10,14<br/>Best use: Night<br/><br/>Luxury Shanghai: malls, offices, global brands, polished urban consumption.]]></description>
+<Point><coordinates>121.4574,31.2267,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wujiang Road - 吴江路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / snack streets<br/>Suggested day: 12<br/>Best use: Snack crawl<br/><br/>Convenient central food street near Jing'an / West Nanjing Road.]]></description>
+<Point><coordinates>121.4615,31.2269,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Jade Buddha Temple - 玉佛寺</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Temples / religion<br/>Suggested day: 11<br/>Best use: Temple day<br/><br/>Major active Buddhist temple with strong devotional atmosphere.]]></description>
+<Point><coordinates>121.4416,31.246,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>M50 Art District - M50创意园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Art / design<br/>Suggested day: 7,10<br/>Best use: Afternoon<br/><br/>Warehouse art district and industrial reuse along Suzhou Creek.]]></description>
+<Point><coordinates>121.4496,31.2471,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Suzhou Creek Walk - 苏州河</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Riverfront / urbanism<br/>Suggested day: 6,10<br/>Best use: Late afternoon<br/><br/>Excellent linear walk for bridges, old warehouses, and waterfront regeneration.]]></description>
+<Point><coordinates>121.465,31.2427,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Lujiazui Central Green - 陆家嘴中心绿地</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 5<br/>Best use: Day + night<br/><br/>Best ground-level place to absorb Pudong's skyscraper cluster.]]></description>
+<Point><coordinates>121.4952,31.2361,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Oriental Pearl Tower - 东方明珠</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 5<br/>Best use: Night/exterior<br/><br/>The retro-futurist symbol of Shanghai's 1990s skyline rise.]]></description>
+<Point><coordinates>121.4998,31.2397,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Tower - 上海中心大厦</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: S-tier landmark / urban core<br/>Suggested day: 5<br/>Best use: Observation deck<br/><br/>China's tallest tower; the vertical expression of Shanghai's modern ambition.]]></description>
+<Point><coordinates>121.501,31.2355,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Jin Mao Tower - 金茂大厦</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / skyscrapers<br/>Suggested day: 5<br/>Best use: Lujiazui walk<br/><br/>Postmodern Chinese skyscraper icon; good contrast with Shanghai Tower and SWFC.]]></description>
+<Point><coordinates>121.501,31.2369,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai World Financial Center - 上海环球金融中心</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / skyscrapers<br/>Suggested day: 5<br/>Best use: Lujiazui walk<br/><br/>Another key piece of the Lujiazui skyline; useful for skyline comparison.]]></description>
+<Point><coordinates>121.5028,31.2367,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Museum of Art Pudong - 浦东美术馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Art / design<br/>Suggested day: 5,7<br/>Best use: 2 hrs<br/><br/>Contemporary art museum with direct Bund-facing setting.]]></description>
+<Point><coordinates>121.5014,31.2406,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Pudong Binjiang Avenue - 浦东滨江大道</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Riverfront / urbanism<br/>Suggested day: 5<br/>Best use: Sunset/night<br/><br/>Best Pudong-side promenade for looking back at the Bund.]]></description>
+<Point><coordinates>121.506,31.238,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Museum East - 上海博物馆东馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / civilization<br/>Suggested day: 4,5<br/>Best use: 3-4 hrs<br/><br/>New major museum stop for Chinese art/civilization; anchor for Pudong culture day.]]></description>
+<Point><coordinates>121.5526,31.2249,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Science and Technology Museum - 上海科技馆</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Museums / science<br/>Suggested day: 5<br/>Best use: Optional<br/><br/>Science museum near Century Park; useful if you want institutions beyond art/history.]]></description>
+<Point><coordinates>121.5387,31.2196,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Century Park - 世纪公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / daily life<br/>Suggested day: 5,10<br/>Best use: Rest/nature<br/><br/>Large Pudong park showing planned-city green space.]]></description>
+<Point><coordinates>121.5489,31.2144,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>China Art Museum / China Pavilion - 中华艺术宫</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Art / design<br/>Suggested day: 7,13<br/>Best use: Expo add-on<br/><br/>Former Expo 2010 China Pavilion; architecture and national-culture display.]]></description>
+<Point><coordinates>121.4935,31.1858,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>World Expo Culture Park - 世博文化公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / daily life<br/>Suggested day: 7,13<br/>Best use: Expo add-on<br/><br/>Post-Expo transformation into green/cultural space.]]></description>
+<Point><coordinates>121.4894,31.1839,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Taikoo Li Qiantan - 前滩太古里</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Shopping / consumer culture<br/>Suggested day: 13<br/>Best use: Outer Shanghai<br/><br/>New polished lifestyle development; useful for seeing post-Lujiazui Shanghai planning.]]></description>
+<Point><coordinates>121.4783,31.1514,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Astronomy Museum - 上海天文馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Museums / science<br/>Suggested day: 13<br/>Best use: Half/full day<br/><br/>Architecturally ambitious science museum in Lingang; pairs with Dishui Lake/new-city edge.]]></description>
+<Point><coordinates>121.9295,30.9154,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Dishui Lake - 滴水湖</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Outer Shanghai / planned city<br/>Suggested day: 13<br/>Best use: Lingang day<br/><br/>Planned-city edge of Shanghai; extreme contrast with old Puxi.]]></description>
+<Point><coordinates>121.9148,30.9087,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Sihang Warehouse Battle Memorial - 四行仓库抗战纪念馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / war memory<br/>Suggested day: 6<br/>Best use: Morning<br/><br/>Important 1937 Battle of Shanghai memory site on Suzhou Creek.]]></description>
+<Point><coordinates>121.4743,31.2439,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>1933 Old Millfun - 1933老场坊</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Industrial reuse / architecture<br/>Suggested day: 6<br/>Best use: Architecture stop<br/><br/>Former slaughterhouse with dramatic concrete spatial design; strong industrial-reuse stop.]]></description>
+<Point><coordinates>121.4922,31.2548,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Jewish Refugees Museum - 上海犹太难民纪念馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Museums / war memory<br/>Suggested day: 6<br/>Best use: 2 hrs<br/><br/>One of Shanghai's most meaningful WWII stories: Jewish refugees in Hongkou.]]></description>
+<Point><coordinates>121.5014,31.2565,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tilanqiao Historic Area - 提篮桥</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic streets / memory<br/>Suggested day: 6<br/>Best use: After museum<br/><br/>Walk the surrounding refugee/old-neighborhood area, not only the museum.]]></description>
+<Point><coordinates>121.5068,31.2549,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Duolun Road Cultural Street - 多伦路文化名人街</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Historic streets / culture<br/>Suggested day: 6<br/>Best use: Afternoon<br/><br/>Literary/cultural street linked with Republican-era writers and old Hongkou.]]></description>
+<Point><coordinates>121.4858,31.2661,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Lu Xun Park - 鲁迅公园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Parks / daily life<br/>Suggested day: 6,10<br/>Best use: Morning/afternoon<br/><br/>Local park life plus literary memory.]]></description>
+<Point><coordinates>121.4827,31.2727,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Lu Xun Museum - 鲁迅纪念馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Museums / literature<br/>Suggested day: 6<br/>Best use: Add-on<br/><br/>Key modern Chinese literary memory.]]></description>
+<Point><coordinates>121.4846,31.2728,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Broadway Mansions - 上海大厦</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Architecture / Art Deco<br/>Suggested day: 6<br/>Best use: Bridge/Suzhou Creek<br/><br/>Dramatic old tower at Suzhou Creek and the Bund edge.]]></description>
+<Point><coordinates>121.4894,31.2496,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yangpu Riverside - 杨浦滨江</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Riverfront / urbanism<br/>Suggested day: 10,13<br/>Best use: Late afternoon<br/><br/>Industrial waterfront reuse; excellent urbanism contrast with the Bund and West Bund.]]></description>
+<Point><coordinates>121.535,31.262,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fudan University - 复旦大学</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Universities / modern China<br/>Suggested day: 10,13<br/>Best use: Optional<br/><br/>Academic Shanghai; pairs with Wujiaochang/Yangpu if you like universities.]]></description>
+<Point><coordinates>121.503,31.2982,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tongji University - 同济大学</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Universities / modern China<br/>Suggested day: 10,13<br/>Best use: Optional<br/><br/>Urbanism/architecture/engineering associations; good Yangpu add-on.]]></description>
+<Point><coordinates>121.4994,31.2852,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wujiaochang - 五角场</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Shopping / consumer culture<br/>Suggested day: 10,13<br/>Best use: Optional<br/><br/>Student/commercial node in northeast Shanghai, very different from FFC/Bund.]]></description>
+<Point><coordinates>121.5146,31.3031,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>West Bund Riverside - 西岸滨江</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Riverfront / urbanism<br/>Suggested day: 7<br/>Best use: Afternoon/sunset<br/><br/>Shanghai's best art-and-waterfront redevelopment corridor.]]></description>
+<Point><coordinates>121.4684,31.1846,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Long Museum West Bund - 龙美术馆 西岸馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: 2 hrs<br/><br/>Major private art museum and anchor of West Bund's cultural identity.]]></description>
+<Point><coordinates>121.4686,31.1846,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tank Shanghai - 油罐艺术中心</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: 1-2 hrs<br/><br/>Oil-tank adaptive reuse; great symbol of industrial-to-cultural Shanghai.]]></description>
+<Point><coordinates>121.4634,31.1798,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yuz Museum - 余德耀美术馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: If exhibition interests you<br/><br/>Large-scale contemporary art venue in West Bund.]]></description>
+<Point><coordinates>121.4664,31.1808,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>West Bund Museum - 西岸美术馆</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: Exhibition-dependent<br/><br/>International-facing museum on West Bund.]]></description>
+<Point><coordinates>121.4649,31.1842,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Start Museum - 星美术馆</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: Optional<br/><br/>Another node in the West Bund contemporary-art cluster.]]></description>
+<Point><coordinates>121.4678,31.1792,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Power Station of Art - 上海当代艺术博物馆</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Art / design<br/>Suggested day: 7<br/>Best use: 2 hrs<br/><br/>Former power station turned contemporary art museum; one of Shanghai's best reuse projects.]]></description>
+<Point><coordinates>121.4893,31.203,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Houtan Park - 后滩公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / daily life<br/>Suggested day: 7,13<br/>Best use: Expo/river add-on<br/><br/>Post-industrial ecological park along the river.]]></description>
+<Point><coordinates>121.4895,31.1803,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Botanical Garden - 上海植物园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / nature<br/>Suggested day: 7,13<br/>Best use: Optional nature<br/><br/>Good southern-city nature add-on if you want slower green time.]]></description>
+<Point><coordinates>121.449,31.1497,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Longhua Temple - 龙华寺</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Temples / religion<br/>Suggested day: 11<br/>Best use: Morning<br/><br/>Older, more atmospheric temple complex; major Buddhist site.]]></description>
+<Point><coordinates>121.4525,31.1752,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Longhua Martyrs Cemetery - 龙华烈士陵园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Museums / political history<br/>Suggested day: 11<br/>Best use: Longhua add-on<br/><br/>Revolutionary martyr memory; pairs with Longhua Temple for layered meaning.]]></description>
+<Point><coordinates>121.4485,31.1762,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Huanghe Road Food Street - 黄河路美食街</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Food / snack streets<br/>Suggested day: 12<br/>Best use: Lunch/dinner<br/><br/>Classic central food street near People's Square; good for xiaolongbao/shengjian crawl.]]></description>
+<Point><coordinates>121.4729,31.2353,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Yunnan South Road Food Street - 云南南路美食街</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Food / snack streets<br/>Suggested day: 12<br/>Best use: Snack crawl<br/><br/>Old snack-street backbone near Old City/People's Square.]]></description>
+<Point><coordinates>121.4807,31.2255,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhaozhou Road - 肇周路</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / local texture<br/>Suggested day: 12<br/>Best use: Breakfast/lunch<br/><br/>Local food street energy south of Xintiandi.]]></description>
+<Point><coordinates>121.478,31.2147,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Dingxi Road - 定西路</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Food / local texture<br/>Suggested day: 10,12<br/>Best use: Dinner<br/><br/>Neighborhood food street vibe outside the tourist core.]]></description>
+<Point><coordinates>121.4292,31.2146,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tianyaoqiao Road - 天钥桥路</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Food / local texture<br/>Suggested day: 11,12<br/>Best use: Xujiahui food<br/><br/>Food options near Xujiahui; useful after cathedral/park route.]]></description>
+<Point><coordinates>121.4431,31.1903,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Jia Jia Tang Bao - 佳家汤包</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Lunch<br/><br/>Classic soup dumpling stop near People's Square.]]></description>
+<Point><coordinates>121.4742,31.2364,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanxiang Steamed Bun - Yuyuan - 南翔馒头店</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Food / classic shops<br/>Suggested day: 2,12<br/>Best use: Old City day<br/><br/>Historic/tourist-famous xiaolongbao institution inside the Yuyuan area.]]></description>
+<Point><coordinates>121.4916,31.2278,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Da Hu Chun - 大壶春</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Shengjian crawl<br/><br/>Old-school shengjianbao style; compare with Xiao Yang.]]></description>
+<Point><coordinates>121.4742,31.2291,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xiao Yang Shengjian - 小杨生煎</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Shengjian crawl<br/><br/>Popular pan-fried bun chain; useful baseline for shengjian.]]></description>
+<Point><coordinates>121.471,31.2318,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shen Da Cheng - 沈大成</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Snack crawl<br/><br/>Old brand for pastries, noodles, and Shanghainese snacks.]]></description>
+<Point><coordinates>121.4786,31.2357,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Guang Ming Cun - 光明邨大酒家</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Takeout/snacks<br/><br/>Old Shanghai bakery/restaurant energy; often queue-worthy.]]></description>
+<Point><coordinates>121.4569,31.2208,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Lao Jesse - 老吉士</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Food / Shanghainese cuisine<br/>Suggested day: 12<br/>Best use: Dinner<br/><br/>Classic Shanghainese cooking; reserve if you want a meaningful benbang meal.]]></description>
+<Point><coordinates>121.449,31.2078,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fu 1088 - 福1088</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / Shanghainese cuisine<br/>Suggested day: 12<br/>Best use: Refined dinner<br/><br/>Refined villa-style Shanghainese meal; good for a more polished dinner.]]></description>
+<Point><coordinates>121.443,31.2202,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>A Niang Mian - 阿娘面</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Noodle lunch<br/><br/>Classic yellow croaker noodle reference point.]]></description>
+<Point><coordinates>121.4669,31.2184,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wei Xiang Zhai - 味香斋</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Food / classic shops<br/>Suggested day: 12<br/>Best use: Noodle/snack<br/><br/>Sesame noodles/local snack institution near Huaihai area.]]></description>
+<Point><coordinates>121.4571,31.2254,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Deda Western Restaurant - 德大西菜社</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Food / old Shanghai western<br/>Suggested day: 12<br/>Best use: Nostalgia meal<br/><br/>Old-school Shanghai Western food, a treaty-port cultural echo.]]></description>
+<Point><coordinates>121.461,31.222,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>South Bund Fabric Market - 南外滩轻纺面料市场</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / craft<br/>Suggested day: 14<br/>Best use: Tailoring/gifts<br/><br/>Tailored shirts/jackets/fabric shopping; practical and memorable.]]></description>
+<Point><coordinates>121.5001,31.2119,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tianshan Tea City - 天山茶城</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / tea<br/>Suggested day: 14<br/>Best use: Tea/gifts<br/><br/>Tea-shopping stop if you want meaningful gifts to bring home.]]></description>
+<Point><coordinates>121.4075,31.2166,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Plaza 66 - 恒隆广场</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / consumer culture<br/>Suggested day: 10,14<br/>Best use: Luxury mall<br/><br/>Top-end luxury mall; sharp contrast with old lanes and food streets.]]></description>
+<Point><coordinates>121.4553,31.2266,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>HKRI Taikoo Hui - 兴业太古汇</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / consumer culture<br/>Suggested day: 10,14<br/>Best use: Mall/food<br/><br/>High-design mall/office/lifestyle complex in Jing'an.]]></description>
+<Point><coordinates>121.463,31.2268,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>IAPM Mall - 环贸iapm</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / consumer culture<br/>Suggested day: 3,12,14<br/>Best use: Night food/shopping<br/><br/>Best-located upscale mall near FFC/Huaihai for food and late shopping.]]></description>
+<Point><coordinates>121.4585,31.2179,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>K11 Art Mall - K11购物艺术中心</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Shopping / art / consumer culture<br/>Suggested day: 2,14<br/>Best use: Xintiandi add-on<br/><br/>Art-shopping hybrid, useful for Shanghai lifestyle branding.]]></description>
+<Point><coordinates>121.4748,31.2206,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TX Huaihai - TX淮海</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Shopping / youth culture<br/>Suggested day: 3,14<br/>Best use: Short stop<br/><br/>Youth/creative retail signal on Huaihai Road.]]></description>
+<Point><coordinates>121.4602,31.2212,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Columbia Circle - 上生新所</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Shopping / lifestyle urbanism<br/>Suggested day: 10,14<br/>Best use: Cafe/rest<br/><br/>Historic compound turned lifestyle district; good west-of-FFC add-on.]]></description>
+<Point><coordinates>121.4166,31.2094,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhongshan Park - 中山公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / daily life<br/>Suggested day: 10<br/>Best use: Morning<br/><br/>Local park life in Changning, away from the tourist core.]]></description>
+<Point><coordinates>121.425,31.2243,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Gongqing Forest Park - 共青森林公园</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / nature<br/>Suggested day: 13<br/>Best use: Half day<br/><br/>Large forest park for a green break and local leisure culture.]]></description>
+<Point><coordinates>121.548,31.321,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Chenshan Botanical Garden - 辰山植物园</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Parks / nature<br/>Suggested day: 13<br/>Best use: Half day<br/><br/>Excellent outer-Shanghai nature stop; pairs with Sheshan/Guangfulin.]]></description>
+<Point><coordinates>121.1841,31.0813,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Sheshan Basilica - 佘山圣母大殿</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Temples / religion<br/>Suggested day: 13<br/>Best use: Outer Shanghai<br/><br/>Major Catholic pilgrimage site on Shanghai's rare hill country.]]></description>
+<Point><coordinates>121.19,31.0965,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Guangfulin Cultural Relics Park - 广富林文化遗址</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Outer Shanghai / history<br/>Suggested day: 13<br/>Best use: Half day<br/><br/>Archaeology/cultural-history site in Songjiang; pairs with Chenshan/Sheshan.]]></description>
+<Point><coordinates>121.2144,31.0649,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Thames Town - 泰晤士小镇</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Outer Shanghai / planned city<br/>Suggested day: 13<br/>Best use: Optional<br/><br/>Surreal planned-town imitation urbanism; meaningful if you like odd city-building experiments.]]></description>
+<Point><coordinates>121.1932,31.0349,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Dongtan Wetland - Chongming - 东滩湿地</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Parks / nature<br/>Suggested day: 13<br/>Best use: Full day<br/><br/>Birds/wetland/nature Shanghai; very different from central urbanism.]]></description>
+<Point><coordinates>121.9645,31.5166,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xisha Mingzhu Lake - 西沙明珠湖</name>
+<styleUrl>#priC</styleUrl>
+<description><![CDATA[Priority: C<br/>Category: Parks / nature<br/>Suggested day: 13<br/>Best use: Full day<br/><br/>Chongming nature/wetland option if you want outer-island slowness.]]></description>
+<Point><coordinates>121.267,31.723,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhujiajiao Ancient Town - 朱家角古镇</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Water towns / old towns<br/>Suggested day: 8<br/>Best use: Half/full day<br/><br/>Best Shanghai water-town trip: canals, bridges, hand boats, old lanes.]]></description>
+<Point><coordinates>121.0476,31.1076,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Qibao Old Street - 七宝老街</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Water towns / old towns<br/>Suggested day: 8<br/>Best use: Half day<br/><br/>Easiest metro-accessible old town; more compact and commercial than Zhujiajiao.]]></description>
+<Point><coordinates>121.3507,31.1558,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Fengjing Ancient Town - 枫泾古镇</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Water towns / old towns<br/>Suggested day: 8,13<br/>Best use: Optional<br/><br/>Further-out water town with older Jiangnan texture.]]></description>
+<Point><coordinates>121.0121,30.8898,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Xinchang Ancient Town - 新场古镇</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Water towns / old towns<br/>Suggested day: 8,13<br/>Best use: Optional<br/><br/>Old town in Pudong; more local/less core than Zhujiajiao.]]></description>
+<Point><coordinates>121.6488,31.0456,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanxiang Old Street - 南翔老街</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Water towns / old towns<br/>Suggested day: 8,13<br/>Best use: Optional<br/><br/>Historic old street and xiaolongbao association.]]></description>
+<Point><coordinates>121.323,31.296,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhaojialou Ancient Town - 召稼楼古镇</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Water towns / old towns<br/>Suggested day: 8,13<br/>Best use: Optional<br/><br/>Old-town option in Minhang/Pudong edge.]]></description>
+<Point><coordinates>121.52,31.0832,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Panlong Tiandi - 蟠龙天地</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Water towns / lifestyle urbanism<br/>Suggested day: 8,14<br/>Best use: Half day/evening<br/><br/>Redeveloped old-town/lifestyle hybrid; highly relevant for modern heritage packaging.]]></description>
+<Point><coordinates>121.2925,31.1888,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Songjiang Old Town - 松江老城</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Water towns / old towns<br/>Suggested day: 13<br/>Best use: Outer Shanghai<br/><br/>Older Shanghai-region history beyond the central city.]]></description>
+<Point><coordinates>121.227,31.01,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Disneyland - 上海迪士尼度假区</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Entertainment / leisure<br/>Suggested day: Optional<br/>Best use: Full day<br/><br/>Not deep old-Shanghai, but meaningful for modern Chinese family leisure and IP culture.]]></description>
+<Point><coordinates>121.657,31.144,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Disneytown - 迪士尼小镇</name>
+<styleUrl>#priC</styleUrl>
+<description><![CDATA[Priority: C<br/>Category: Entertainment / leisure<br/>Suggested day: Optional<br/>Best use: Evening/add-on<br/><br/>Good if you go to Disneyland or want themed leisure without full park day.]]></description>
+<Point><coordinates>121.663,31.1458,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>LEGOLAND Shanghai Resort - 上海乐高乐园度假区</name>
+<styleUrl>#priC</styleUrl>
+<description><![CDATA[Priority: C<br/>Category: Entertainment / leisure<br/>Suggested day: Optional<br/>Best use: Full day<br/><br/>Modern theme-park China; only if personally interesting.]]></description>
+<Point><coordinates>121.164,30.8395,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shanghai Haichang Ocean Park - 上海海昌海洋公园</name>
+<styleUrl>#priC</styleUrl>
+<description><![CDATA[Priority: C<br/>Category: Entertainment / leisure<br/>Suggested day: 13/Optional<br/>Best use: Lingang add-on<br/><br/>Theme-park/aquarium leisure near Lingang/Dishui Lake.]]></description>
+<Point><coordinates>121.927,30.9125,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Happy Valley Shanghai - 上海欢乐谷</name>
+<styleUrl>#priC</styleUrl>
+<description><![CDATA[Priority: C<br/>Category: Entertainment / leisure<br/>Suggested day: Optional<br/>Best use: Full day<br/><br/>Local amusement-park culture; only if you enjoy rides.]]></description>
+<Point><coordinates>121.214,31.094,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Peace Hotel Jazz Bar - 和平饭店爵士酒吧</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Nightlife / performance<br/>Suggested day: 1,14<br/>Best use: Night<br/><br/>Classic old-Shanghai nightlife reference point.]]></description>
+<Point><coordinates>121.4905,31.2407,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>JZ Club - JZ Club</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Nightlife / performance<br/>Suggested day: 3,12,14<br/>Best use: Night<br/><br/>Live jazz/music scene in modern Shanghai.]]></description>
+<Point><coordinates>121.458,31.2183,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>ERA / Shanghai Acrobatic Show area - 上海杂技/时空之旅</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Nightlife / performance<br/>Suggested day: Optional<br/>Best use: Night<br/><br/>Acrobatics is touristy but culturally memorable if you want a show.]]></description>
+<Point><coordinates>121.4545,31.271,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Suzhou - Old City / Gardens - 苏州</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Day trips beyond Shanghai<br/>Suggested day: 9<br/>Best use: Full day<br/><br/>Best high-speed rail day trip for classical gardens, canals, and Jiangnan literati culture.]]></description>
+<Point><coordinates>120.5853,31.2989,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Humble Administrator's Garden - 拙政园</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Day trips beyond Shanghai<br/>Suggested day: 9<br/>Best use: Suzhou day<br/><br/>Suzhou's essential classical garden; excellent Shanghai contrast.]]></description>
+<Point><coordinates>120.624,31.324,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Pingjiang Road - 平江路</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Day trips beyond Shanghai<br/>Suggested day: 9<br/>Best use: Suzhou day<br/><br/>Canal street, old houses, snacks, and walkable Jiangnan texture.]]></description>
+<Point><coordinates>120.63,31.3158,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Hangzhou - West Lake - 杭州西湖</name>
+<styleUrl>#priS</styleUrl>
+<description><![CDATA[Priority: S<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Full day/overnight<br/><br/>Most meaningful nearby city if you can spare a full day or overnight.]]></description>
+<Point><coordinates>120.147,30.246,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Longjing Tea Fields - 龙井茶田</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Hangzhou add-on<br/><br/>Tea landscape and quiet Zhejiang culture beyond Shanghai.]]></description>
+<Point><coordinates>120.099,30.22,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Wuzhen Water Town - 乌镇</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Full day/overnight<br/><br/>Polished but atmospheric water town; stronger as overnight than rushed day.]]></description>
+<Point><coordinates>120.4925,30.7465,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Tongli Water Town - 同里</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Full day<br/><br/>Water-town alternative near Suzhou; calmer than some famous towns.]]></description>
+<Point><coordinates>120.7217,31.1614,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Zhouzhuang Water Town - 周庄</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Full day<br/><br/>Iconic but touristy water town; choose if you want the classic postcard version.]]></description>
+<Point><coordinates>120.8443,31.1178,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanxun Ancient Town - 南浔古镇</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Full day/overnight<br/><br/>Elegant water town with strong mansion/canal texture; often more rewarding than the obvious options.]]></description>
+<Point><coordinates>120.4301,30.8729,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Shaoxing - 绍兴</name>
+<styleUrl>#priB</styleUrl>
+<description><![CDATA[Priority: B<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Long day/overnight<br/><br/>Canals, rice wine, Lu Xun, and Zhejiang old-city culture.]]></description>
+<Point><coordinates>120.581,30.0008,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>Nanjing - 南京</name>
+<styleUrl>#priA</styleUrl>
+<description><![CDATA[Priority: A<br/>Category: Day trips beyond Shanghai<br/>Suggested day: Optional<br/>Best use: Long day/overnight<br/><br/>Dynastic capital, Republican history, WWII memory; historically huge but better as overnight.]]></description>
+<Point><coordinates>118.7969,32.0603,0</coordinates></Point>
+</Placemark>
+</Document></kml>
