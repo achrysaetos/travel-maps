@@ -10,7 +10,7 @@ Read `specs/0001-v1.md` before any product change.
 - Use **Superpowers** for any non-trivial task (multi-file, architectural, or behavioral changes).
 - Use raw OpenCode only for single-file edits under 20 lines.
 - Run `scripts/verify` before declaring any task complete.
-- Do not commit unless explicitly asked.
+- If you are confident with the code, feel free to add and commit your changes.
 
 ## Done Criteria
 - Code exists and is committed-ready.

@@ -3,31 +3,32 @@
 
   "plugin": ["superpowers@git+https://github.com/obra/superpowers.git"],
 
-  // "permission": {
-  //   "bash": {
-  //     "*": "ask",
-  //     "git status*": "allow",
-  //     "git diff*": "allow",
-  //     "./scripts/verify": "allow",
-  //     "scripts/verify": "allow"
-  //   },
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git commit*": "ask",
+      "./scripts/verify": "allow",
+      "scripts/verify": "allow"
+    },
 
-  //   "edit": {
-  //     "*": "allow",
-  //     ".github/workflows/**": "ask",
-  //     "migrations/**": "ask",
-  //     "db/migrations/**": "ask",
-  //     "package.json": "ask",
-  //     "pnpm-lock.yaml": "ask",
-  //     "package-lock.json": "ask",
-  //     "yarn.lock": "ask",
-  //     "bun.lockb": "ask",
-  //     ".env*": "deny",
-  //     "**/.env*": "deny"
-  //   },
+    "edit": {
+      "*": "allow",
+      ".github/workflows/**": "ask",
+      "migrations/**": "ask",
+      "db/migrations/**": "ask",
+      "package.json": "ask",
+      "pnpm-lock.yaml": "ask",
+      "package-lock.json": "ask",
+      "yarn.lock": "ask",
+      "bun.lockb": "ask",
+      ".env*": "deny",
+      "**/.env*": "deny"
+    },
 
-  //   "browser_use_*": "deny"
-  // },
+    "browser_use_*": "deny"
+  },
 
   "mcp": {
     "playwright": {
