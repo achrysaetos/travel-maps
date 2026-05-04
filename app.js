@@ -16,8 +16,8 @@
     clusterDisableZoom: 15,
     tiers: {
       S: { color: '#d7191c', label: 'Must do' },
-      A: { color: '#fdae61', label: 'High value' },
-      B: { color: '#2ca02c', label: 'Optional' },
+      A: { color: '#e67e22', label: 'High value' },
+      B: { color: '#f1c40f', label: 'Optional' },
       C: { color: '#777777', label: 'Niche' }
     }
   };
@@ -27,7 +27,7 @@
   let allFeatures = [];
   let categoryLayers = {};
   let categoryClusters = {};
-  let activeTiers = new Set(['S', 'A']);
+  let activeTiers = new Set(['S', 'A', 'B']);
   let activeCityCategories = new Map(); // city -> Set(categories)
   let searchQuery = '';
   let searchDebounceTimer = null;
@@ -458,9 +458,9 @@
   function initReset() {
     els.resetBtn.addEventListener('click', () => {
       // Reset tiers
-      activeTiers = new Set(['S', 'A']);
+      activeTiers = new Set(['S', 'A', 'B']);
       document.querySelectorAll('.tier-filters input').forEach(cb => {
-        cb.checked = ['S', 'A'].includes(cb.dataset.tier);
+        cb.checked = ['S', 'A', 'B'].includes(cb.dataset.tier);
       });
 
       // Reset places: rebuild filters from scratch
