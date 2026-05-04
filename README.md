@@ -5,7 +5,7 @@ An interactive map for curated city travel guides.
 ## Current Status
 - v1 spec defined in `specs/0001-v1.md`
 - Harness created for OpenCode + Superpowers workflow
-- No product code yet — awaiting implementation approval
+- Product code implemented: Shanghai interactive map with 156 POIs
 
 ## Quick Start
 ```bash
@@ -17,11 +17,12 @@ python3 -m http.server 8000
 
 ## Project Structure
 ```
-├── index.html          # App entrypoint (not yet created)
-├── app.js              # Map logic (not yet created)
-├── style.css           # Styles (not yet created)
+├── index.html          # App entrypoint
+├── app.js              # Map logic, filtering, search
+├── style.css           # Responsive sidebar + map styles
 ├── data/
-│   └── shanghai.json   # POI data (not yet created)
+│   └── shanghai.geojson # POI data (156 places)
+├── temp/               # Original brute-force implementation
 ├── specs/              # Product specs
 ├── decisions/          # Architecture Decision Records
 ├── docs/               # Process and reference docs

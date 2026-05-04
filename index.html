@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Shanghai Meaning Map</title>
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css">
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+
+  <!-- Marker Cluster -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar" class="open">
+      <header class="sidebar-header">
+        <h1>Shanghai Meaning Map</h1>
+        <p class="subtitle">Two-week curated travel guide</p>
+        <button id="sidebar-toggle" class="toggle-btn" aria-label="Toggle sidebar">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+      </header>
+
+      <div class="sidebar-content">
+        <div class="search-box">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="search-input" placeholder="Search places..." autocomplete="off">
+          <button id="search-clear" class="clear-btn hidden" aria-label="Clear search">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+
+        <div class="stats-bar">
+          <span id="visible-count">0</span> of <span id="total-count">0</span> places
+        </div>
+
+        <div class="filter-section">
+          <h3>Priority</h3>
+          <div class="tier-filters">
+            <label class="tier-filter tier-s">
+              <input type="checkbox" checked data-tier="S">
+              <span class="tier-dot"></span>
+              <span class="tier-label">S — Must do</span>
+            </label>
+            <label class="tier-filter tier-a">
+              <input type="checkbox" checked data-tier="A">
+              <span class="tier-dot"></span>
+              <span class="tier-label">A — High value</span>
+            </label>
+            <label class="tier-filter tier-b">
+              <input type="checkbox" checked data-tier="B">
+              <span class="tier-dot"></span>
+              <span class="tier-label">B — Optional</span>
+            </label>
+            <label class="tier-filter tier-c">
+              <input type="checkbox" checked data-tier="C">
+              <span class="tier-dot"></span>
+              <span class="tier-label">C — Niche</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <h3>Categories</h3>
+          <div id="category-filters" class="category-filters">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <button id="reset-filters" class="reset-btn">
+            <i class="fas fa-undo"></i> Reset all filters
+          </button>
+        </div>
+
+        <div class="legend-note">
+          <p>Coordinates are hand-placed for planning. Confirm exact entrances/hours in Amap/Apple Maps before going.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main id="map-container">
+      <button id="sidebar-open" class="toggle-btn floating" aria-label="Open sidebar">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
