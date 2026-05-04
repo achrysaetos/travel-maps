@@ -155,18 +155,44 @@ html, body {
   display: none;
 }
 
-/* ─── Stats ─── */
+/* ─── Stats row ─── */
+.stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
 .stats-bar {
   font-size: 12px;
   color: #888;
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid #eee;
+}
+
+.reset-icon-btn {
+  background: none;
+  border: none;
+  padding: 4px 6px;
+  font-size: 12px;
+  color: #bbb;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.15s;
+}
+
+.reset-icon-btn:hover {
+  color: #777;
+  background: #f0f0f0;
 }
 
 /* ─── Filters ─── */
 .filter-section {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
+}
+
+.filter-section.compact {
+  margin-bottom: 8px;
 }
 
 .filter-section:has(.places-filters) {
@@ -187,35 +213,48 @@ html, body {
   margin: 0 0 8px;
 }
 
-/* Tier filters */
+/* Tier filters — horizontal compact */
 .tier-filters {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  flex-direction: row;
+  gap: 4px;
 }
 
 .tier-filter {
+  flex: 1;
   display: flex;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  gap: 4px;
   cursor: pointer;
-  padding: 4px 6px;
-  border-radius: 6px;
+  padding: 3px 0;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
   transition: background 0.1s;
+  user-select: none;
 }
 
 .tier-filter:hover {
-  background: #f0f0f0;
+  background: #f5f5f5;
 }
 
 .tier-filter input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
   margin: 0;
-  cursor: pointer;
+}
+
+.tier-filter input:not(:checked) ~ .tier-label,
+.tier-filter input:not(:checked) ~ .tier-dot {
+  opacity: 0.35;
 }
 
 .tier-dot {
-  width: 10px;
-  height: 10px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   flex-shrink: 0;
 }
@@ -226,8 +265,9 @@ html, body {
 .tier-c .tier-dot { background: #777; }
 
 .tier-label {
-  font-size: 13px;
-  color: #444;
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
 }
 
 /* Places header */
@@ -423,36 +463,14 @@ html, body {
 .tier-count.tier-b { background: #2b83ba; }
 .tier-count.tier-c { background: #999; }
 
-/* Reset button */
-.reset-btn {
-  width: 100%;
-  padding: 8px 12px;
-  background: #fff;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  font-size: 13px;
-  color: #555;
-  cursor: pointer;
-  transition: all 0.15s;
-}
-
-.reset-btn:hover {
-  background: #f5f5f5;
-  border-color: #bbb;
-}
-
 /* Legend note */
 .legend-note {
-  margin-top: 16px;
-  padding-top: 14px;
+  margin-top: 6px;
+  padding-top: 6px;
   border-top: 1px solid #eee;
-}
-
-.legend-note p {
-  font-size: 11px;
-  color: #999;
-  line-height: 1.45;
-  margin: 0;
+  text-align: center;
+  font-size: 12px;
+  color: #ccc;
 }
 
 /* ─── Map ─── */

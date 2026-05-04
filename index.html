@@ -39,32 +39,34 @@
           </button>
         </div>
 
-        <div class="stats-bar">
-          <span id="visible-count">0</span> of <span id="total-count">0</span> places
+        <div class="stats-row">
+          <span class="stats-bar"><span id="visible-count">0</span> of <span id="total-count">0</span> places</span>
+          <button id="reset-filters" class="reset-icon-btn" title="Reset all filters">
+            <i class="fas fa-undo"></i>
+          </button>
         </div>
 
-        <div class="filter-section">
-          <h3>Priority</h3>
+        <div class="filter-section compact">
           <div class="tier-filters">
-            <label class="tier-filter tier-s">
+            <label class="tier-filter tier-s" title="S — Must do">
               <input type="checkbox" checked data-tier="S">
               <span class="tier-dot"></span>
-              <span class="tier-label">S — Must do</span>
+              <span class="tier-label">S</span>
             </label>
-            <label class="tier-filter tier-a">
+            <label class="tier-filter tier-a" title="A — High value">
               <input type="checkbox" checked data-tier="A">
               <span class="tier-dot"></span>
-              <span class="tier-label">A — High value</span>
+              <span class="tier-label">A</span>
             </label>
-            <label class="tier-filter tier-b">
+            <label class="tier-filter tier-b" title="B — Optional">
               <input type="checkbox" checked data-tier="B">
               <span class="tier-dot"></span>
-              <span class="tier-label">B — Optional</span>
+              <span class="tier-label">B</span>
             </label>
-            <label class="tier-filter tier-c">
+            <label class="tier-filter tier-c" title="C — Niche">
               <input type="checkbox" checked data-tier="C">
               <span class="tier-dot"></span>
-              <span class="tier-label">C — Niche</span>
+              <span class="tier-label">C</span>
             </label>
           </div>
         </div>
@@ -83,14 +85,8 @@
           </div>
         </div>
 
-        <div class="filter-section">
-          <button id="reset-filters" class="reset-btn">
-            <i class="fas fa-undo"></i> Reset all filters
-          </button>
-        </div>
-
         <div class="legend-note">
-          <p>Coordinates are hand-placed for planning. Confirm exact entrances/hours in Amap/Apple Maps before going.</p>
+          <i class="fas fa-info-circle" title="Coordinates are hand-placed for planning. Confirm exact entrances/hours in Amap/Apple Maps before going."></i>
         </div>
       </div>
     </aside>
