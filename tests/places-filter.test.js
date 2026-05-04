@@ -104,6 +104,26 @@ function runTests() {
     });
   });
 
+  // Test 6: Categories are first-level only (no " / " in displayed names)
+  test('Categories are compressed to first-level only', () => {
+    const placesFilters = document.getElementById('places-filters');
+    assert(placesFilters, 'places-filters not found');
+    
+    const categoryNames = placesFilters.querySelectorAll('.places-category-name');
+    let hasSecondLevel = false;
+    let offenders = [];
+    
+    categoryNames.forEach(el => {
+      const text = el.textContent;
+      if (text.includes(' / ')) {
+        hasSecondLevel = true;
+        offenders.push(text);
+      }
+    });
+    
+    assert(!hasSecondLevel, `Found second-level categories: ${offenders.join(', ')}`);
+  });
+
   console.log('\n=== Test Results ===');
   let passCount = 0;
   let failCount = 0;

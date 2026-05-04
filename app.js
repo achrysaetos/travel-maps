@@ -46,6 +46,13 @@
     totalCount: document.getElementById('total-count')
   };
 
+  // ─── Helpers ───
+  function getFirstLevelCategory(cat) {
+    if (!cat) return 'Other';
+    const parts = cat.split(' / ');
+    return parts[0].trim();
+  }
+
   // ─── Icons ───
   function createIcon(tier) {
     const color = CONFIG.tiers[tier]?.color || CONFIG.tiers.C.color;
@@ -174,7 +181,7 @@
 
     allFeatures.forEach(f => {
       const city = f.properties.city || 'Other';
-      const cat = f.properties.category || 'Other';
+      const cat = getFirstLevelCategory(f.properties.category);
       const tier = f.properties.tier || 'C';
 
       if (!hierarchy.has(city)) {
@@ -339,7 +346,7 @@
 
     const byCategory = {};
     allFeatures.forEach(f => {
-      const cat = f.properties.category || 'Other';
+      const cat = getFirstLevelCategory(f.properties.category);
       if (!byCategory[cat]) byCategory[cat] = [];
       byCategory[cat].push(f);
     });
@@ -389,7 +396,7 @@
 
       allMarkers.forEach(marker => {
         const p = marker.featureProps;
-        if (p.category !== cat) return;
+        if (getFirstLevelCategory(p.category) !== cat) return;
 
         const city = p.city || 'Other';
         const cityCats = activeCityCategories.get(city);
