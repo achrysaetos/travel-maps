@@ -10,7 +10,6 @@ Read `specs/0001-v1.md` before any product change.
 - Use **Superpowers** for any non-trivial task (multi-file, architectural, or behavioral changes).
 - Use raw OpenCode only for single-file edits under 20 lines.
 - Run `scripts/verify` before declaring any task complete.
-- If you are confident with the code, feel free to add and commit your changes.
 
 ## Done Criteria
 - Code exists and is committed-ready.
@@ -18,6 +17,7 @@ Read `specs/0001-v1.md` before any product change.
 - Manual smoke test performed for UI changes.
 - No secrets or API keys committed.
 - Scope matches the spec or an explicit deviation is documented in `decisions/`.
+- If you are confident with the code, feel free to add and commit your changes.
 
 ## Commands
 - `scripts/bootstrap` — set up repo after clone.

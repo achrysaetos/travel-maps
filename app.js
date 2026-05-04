@@ -8,7 +8,7 @@
 
   // ─── Configuration ───
   const CONFIG = {
-    dataUrl: 'data/shanghai.geojson',
+    dataUrl: 'data/shanghai_v2.geojson',
     center: [31.2304, 121.4737],
     zoom: 11,
     minZoom: 9,
@@ -29,6 +29,7 @@
   let categoryClusters = {};
   let activeTiers = new Set(['S', 'A', 'B', 'C']);
   let activeCategories = new Set();
+  let activeCities = new Set();
   let searchQuery = '';
   let searchDebounceTimer = null;
 
@@ -39,6 +40,7 @@
     sidebarToggle: document.getElementById('sidebar-toggle'),
     sidebarOpen: document.getElementById('sidebar-open'),
     categoryFilters: document.getElementById('category-filters'),
+    cityFilters: document.getElementById('city-filters'),
     searchInput: document.getElementById('search-input'),
     searchClear: document.getElementById('search-clear'),
     resetBtn: document.getElementById('reset-filters'),
@@ -64,19 +66,19 @@
 
   // ─── Popup content builder ───
   function buildPopup(props) {
-    const tierColor = CONFIG.tiers[props.priority]?.color || '#777';
+    const tierColor = CONFIG.tiers[props.tier]?.color || '#777';
     const mapsQuery = encodeURIComponent(props.name);
     return `
       <div class="popup-content">
         <h3>${escapeHtml(props.name)}</h3>
         ${props.zh ? `<div class="popup-zh">${escapeHtml(props.zh)}</div>` : ''}
         <div class="popup-meta">
-          <span class="tier-badge" style="background:${tierColor}">${props.priority}</span>
+          <span class="tier-badge" style="background:${tierColor}">${props.tier}</span>
           <span class="category-badge">${escapeHtml(props.category)}</span>
         </div>
-        ${props.days ? `<div class="popup-days"><strong>Suggested days:</strong> ${escapeHtml(props.days)}</div>` : ''}
+        ${props.suggested_day ? `<div class="popup-days"><strong>Suggested days:</strong> ${escapeHtml(props.suggested_day)}</div>` : ''}
         ${props.best_use ? `<div class="popup-best"><strong>Best for:</strong> ${escapeHtml(props.best_use)}</strong></div>` : ''}
-        ${props.why ? `<p class="popup-why">${escapeHtml(props.why)}</p>` : ''}
+        ${props.why_meaningful ? `<p class="popup-why">${escapeHtml(props.why_meaningful)}</p>` : ''}
         <div class="popup-links">
           <a href="https://www.google.com/maps/search/?api=1&query=${props.lat},${props.lon}" target="_blank" rel="noopener">
             <i class="fas fa-map-marker-alt"></i> Google Maps
@@ -160,6 +162,7 @@
       });
 
       els.totalCount.textContent = allFeatures.length;
+      buildCityFilters();
       buildCategoryFilters();
       renderMarkers();
       updateStats();
@@ -173,13 +176,67 @@
     }
   }
 
+  // ─── City filter builder ───
+  function buildCityFilters() {
+    const cities = new Map();
+    allFeatures.forEach(f => {
+      const city = f.properties.city || 'Other';
+      const count = cities.get(city) || 0;
+      cities.set(city, count + 1);
+    });
+
+    const sortedCities = Array.from(cities.entries()).sort((a, b) => b[1] - a[1]);
+
+    els.cityFilters.innerHTML = sortedCities.map(([city, count]) => {
+      activeCities.add(city);
+      return `
+        <label class="city-filter">
+          <input type="checkbox" checked data-city="${escapeHtml(city)}">
+          <span class="checkmark"></span>
+          <span class="city-name" title="${escapeHtml(city)}">${escapeHtml(city)}</span>
+          <span class="city-count">${count}</span>
+        </label>
+      `;
+    }).join('');
+
+    // Attach listeners
+    els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', () => {
+        const city = cb.dataset.city;
+        if (cb.checked) activeCities.add(city);
+        else activeCities.delete(city);
+        updateVisibility();
+      });
+    });
+
+    // Select / unselect all cities
+    const selectAllBtn = document.getElementById('select-all-cities');
+    const unselectAllBtn = document.getElementById('unselect-all-cities');
+
+    if (selectAllBtn) {
+      selectAllBtn.addEventListener('click', () => {
+        cities.forEach((_, city) => activeCities.add(city));
+        els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = true);
+        updateVisibility();
+      });
+    }
+
+    if (unselectAllBtn) {
+      unselectAllBtn.addEventListener('click', () => {
+        activeCities.clear();
+        els.cityFilters.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
+        updateVisibility();
+      });
+    }
+  }
+
   // ─── Category filter builder ───
   function buildCategoryFilters() {
     // Gather per-category stats: total and per-tier counts
     const catStats = new Map();
     allFeatures.forEach(f => {
       const cat = f.properties.category || 'Other';
-      const tier = f.properties.priority || 'C';
+      const tier = f.properties.tier || 'C';
       if (!catStats.has(cat)) {
         catStats.set(cat, { total: 0, tiers: { S: 0, A: 0, B: 0, C: 0 } });
       }
@@ -284,10 +341,10 @@
       features.forEach(f => {
         const p = f.properties;
         const marker = L.marker([p.lat, p.lon], {
-          icon: createIcon(p.priority)
+          icon: createIcon(p.tier)
         });
         marker.bindPopup(buildPopup(p), { maxWidth: 320, minWidth: 260 });
-        marker.bindTooltip(`${p.priority} · ${p.name}${p.zh ? ` (${p.zh})` : ''}`, {
+        marker.bindTooltip(`${p.tier} · ${p.name}${p.zh ? ` (${p.zh})` : ''}`, {
           direction: 'top',
           offset: [0, -28]
         });
@@ -317,14 +374,15 @@
         const p = marker.featureProps;
         if (p.category !== cat) return;
 
-        const tierMatch = activeTiers.has(p.priority);
+        const tierMatch = activeTiers.has(p.tier);
+        const cityMatch = activeCities.has(p.city || 'Other');
         const searchMatch = !q ||
           (p.name && p.name.toLowerCase().includes(q)) ||
           (p.zh && p.zh.toLowerCase().includes(q)) ||
           (p.category && p.category.toLowerCase().includes(q)) ||
-          (p.why && p.why.toLowerCase().includes(q));
+          (p.why_meaningful && p.why_meaningful.toLowerCase().includes(q));
 
-        if (categoryActive && tierMatch && searchMatch) {
+        if (categoryActive && tierMatch && cityMatch && searchMatch) {
           cluster.addLayer(marker);
         }
       });
@@ -367,6 +425,13 @@
       // Reset tiers
       activeTiers = new Set(['S', 'A', 'B', 'C']);
       document.querySelectorAll('.tier-filters input').forEach(cb => cb.checked = true);
+
+      // Reset cities
+      activeCities = new Set();
+      allFeatures.forEach(f => activeCities.add(f.properties.city || 'Other'));
+      if (els.cityFilters) {
+        els.cityFilters.querySelectorAll('input').forEach(cb => cb.checked = true);
+      }
 
       // Reset categories
       activeCategories = new Set();
